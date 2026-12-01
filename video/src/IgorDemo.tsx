@@ -400,7 +400,7 @@ const TodayScene: React.FC = () => (
   <Scene dur={D.today} chapter={1}>
     <Side eyebrow="Tab 1 · Today" title={<>78 dangerous pairs</>}>
       <Line at={20}>IGOR audits the shelves as they stand today.</Line>
-      <Line at={60}>78 incompatible pairs share a shelf, plus 7 bottles in the wrong kind of storage.</Line>
+      <Line at={60}>78 incompatible pairs share a shelf, plus 7 chemicals in the wrong kind of storage.</Line>
       <Line at={150}>Each pair says why, for example “Acid meets base: violent heat and spattering.”</Line>
     </Side>
     <Shot

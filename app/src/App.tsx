@@ -362,7 +362,7 @@ function Today({ conflicts, onPlan }: { conflicts: Conflict[]; onPlan: () => voi
     <div className="today">
       <div className="alarm">
         <strong>{pairs}</strong>
-        <span>dangerous pairs share a shelf right now{conflicts.length > pairs ? `, plus ${conflicts.length - pairs} bottles in the wrong kind of storage` : ""}.</span>
+        <span>dangerous pairs share a shelf right now{conflicts.length > pairs ? `, plus ${conflicts.length - pairs} chemicals in the wrong kind of storage` : ""}.</span>
         <button onClick={onPlan}>Fix it</button>
       </div>
       {[...byLoc.entries()].map(([loc, list]) => (
