@@ -39,6 +39,8 @@ function runOnce(order: Group[], byGroup: Map<Group, Bottle[]>, units: Unit[], p
   // Names of chemicals in each unit, and whether a "store alone" chemical is there.
   const namesIn = new Map<string, Set<string>>(units.map((u) => [u.id, new Set()]));
   const soloIn = new Map<string, boolean>(units.map((u) => [u.id, false]));
+  // Groups that some bottle already in the unit must be kept away from (per-chemical rules).
+  const avoidIn = new Map<string, Set<Group>>(units.map((u) => [u.id, new Set()]));
   const assignment = new Map<string, string>();
   const spills: Spill[] = [];
   const trace: string[] = [];
@@ -50,6 +52,8 @@ function runOnce(order: Group[], byGroup: Map<Group, Bottle[]>, units: Unit[], p
       const soloOk = (u: Unit) => {
         const names = namesIn.get(u.id)!;
         const onlyMe = [...names].every((n) => n === b.name);
+        if (b.avoid?.some((h) => groupsIn.get(u.id)!.has(h))) return false;
+        if (avoidIn.get(u.id)!.has(g)) return false;
         return b.solo ? onlyMe : !soloIn.get(u.id) || onlyMe;
       };
       const candidates = allowedUnits.filter(
@@ -79,6 +83,7 @@ function runOnce(order: Group[], byGroup: Map<Group, Bottle[]>, units: Unit[], p
       groupsIn.get(best.id)!.add(g);
       namesIn.get(best.id)!.add(b.name);
       if (b.solo) soloIn.set(best.id, true);
+      b.avoid?.forEach((h) => avoidIn.get(best.id)!.add(h));
       used.set(best.id, used.get(best.id)! + 1);
       assignment.set(b.id, best.id);
       trace.push(`alloc  ${b.name} [${g}]  -> ${best.name}`);

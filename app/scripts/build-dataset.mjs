@@ -52,7 +52,8 @@ const rows = readFileSync(new URL("./curated.csv", import.meta.url), "utf8")
 
 const out = [];
 const problems = [];
-for (const [name, cas, group, aliases, note, solo] of rows) {
+for (const [name, cas, group, aliases, note, solo, avoid] of rows) {
+  const avoidList = avoid ? avoid.split(";").map((a) => a.trim()).filter(Boolean) : [];
   let cidJson = await getJson(`${PUG}/compound/name/${encodeURIComponent(cas)}/cids/JSON`);
   await sleep(220);
   if (!cidJson) {
@@ -72,6 +73,7 @@ for (const [name, cas, group, aliases, note, solo] of rows) {
       aliases: aliases ? aliases.split(";").map((a) => a.trim()).filter(Boolean) : [],
       note: note || undefined,
       solo: solo === "yes" || undefined,
+      avoid: avoidList.length ? avoidList : undefined,
       hCodes: [],
       source: `https://pubchem.ncbi.nlm.nih.gov/#query=${encodeURIComponent(cas)}`,
     });
@@ -92,6 +94,7 @@ for (const [name, cas, group, aliases, note, solo] of rows) {
     aliases: aliases ? aliases.split(";").map((a) => a.trim()).filter(Boolean) : [],
     note: note || undefined,
     solo: solo === "yes" || undefined,
+      avoid: avoidList.length ? avoidList : undefined,
     hCodes,
     source: `https://pubchem.ncbi.nlm.nih.gov/compound/${cid}`,
   });

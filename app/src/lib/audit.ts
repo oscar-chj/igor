@@ -22,6 +22,7 @@ export type Conflict = PairConflict | PlacementConflict;
 export function audit(bottles: Bottle[], units: Unit[]): Conflict[] {
   const byLocation = new Map<string, Map<string, Group>>();
   const solo = new Set(bottles.filter((b) => b.solo).map((b) => b.name));
+  const avoid = new Map(bottles.filter((b) => b.avoid?.length).map((b) => [b.name, b]));
   const display = new Map<string, string>();
   for (const b of bottles) {
     if (!b.current || b.group === null) continue;
@@ -41,6 +42,9 @@ export function audit(bottles: Bottle[], units: Unit[]): Conflict[] {
         const [bn, bg] = list[j];
         if (incompatible(ag, bg)) {
           out.push({ kind: "pair", location, a: { name: an, group: ag }, b: { name: bn, group: bg }, hazard: hazard(ag, bg) });
+        } else if (avoid.get(an)?.avoid?.includes(bg) || avoid.get(bn)?.avoid?.includes(ag)) {
+          const who = avoid.get(an)?.avoid?.includes(bg) ? avoid.get(an)! : avoid.get(bn)!;
+          out.push({ kind: "pair", location, a: { name: an, group: ag }, b: { name: bn, group: bg }, hazard: who.note ?? `${who.name} must be kept apart.` });
         } else if (solo.has(an) || solo.has(bn)) {
           const alone = solo.has(an) ? an : bn;
           out.push({ kind: "pair", location, a: { name: an, group: ag }, b: { name: bn, group: bg }, hazard: `${alone} must be stored by itself.` });

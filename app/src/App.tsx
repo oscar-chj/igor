@@ -411,10 +411,10 @@ function Location({ loc, list }: { loc: string; list: Conflict[] }) {
 }
 
 function summarize(ids: string[], byId: Map<string, Bottle>) {
-  const m = new Map<string, { name: string; group: Group | null; n: number; from: Set<string> }>();
+  const m = new Map<string, { name: string; group: Group | null; n: number; from: Set<string>; note?: string }>();
   for (const id of ids) {
     const b = byId.get(id)!;
-    const e = m.get(b.name) ?? { name: b.name, group: b.group, n: 0, from: new Set<string>() };
+    const e = m.get(b.name) ?? { name: b.name, group: b.group, n: 0, from: new Set<string>(), note: b.note };
     e.n++;
     if (b.current) e.from.add(b.current);
     m.set(b.name, e);

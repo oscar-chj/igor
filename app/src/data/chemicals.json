@@ -2581,6 +2581,11 @@
         "hypo"
       ],
       "note": "Releases sulfur dioxide with acids. Keep away from acids and oxidizers.",
+      "avoid": [
+        "IA",
+        "OA",
+        "OXA"
+      ],
       "hCodes": [],
       "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24477"
     },
@@ -2594,6 +2599,10 @@
         "sal ammoniac"
       ],
       "note": "Releases ammonia with strong bases. Keep away from hydroxides and chlorates.",
+      "avoid": [
+        "IB",
+        "OB"
+      ],
       "hCodes": [
         "H302",
         "H316",
@@ -2744,6 +2753,10 @@
       "aliases": [
         "iron",
         "iron powder"
+      ],
+      "avoid": [
+        "IA",
+        "OA"
       ],
       "hCodes": [
         "H228",

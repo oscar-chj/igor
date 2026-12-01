@@ -13,8 +13,8 @@
       }
     },
     {
-      "name": "curated-table-needs-sources",
-      "description": "When the hand-checked chemical table changes, rebuild the dataset and check every row resolves on PubChem.",
+      "name": "curated-table-rebuild",
+      "description": "When the hand-checked chemical table changes, rebuild the dataset from PubChem and re-run the dataset checks (valid group, CAS, PubChem source link).",
       "trigger": "PostFileSave",
       "matcher": "app[\\\\/]scripts[\\\\/]curated\\.csv$",
       "timeout": 600,

@@ -77,7 +77,7 @@ export function toBottles(rows: InventoryRow[], overrides: Record<string, Group>
     const group = r.chemical?.group ?? overrides[normalize(r.name)] ?? null;
     const name = r.chemical?.name ?? r.name;
     for (let i = 0; i < r.count; i++) {
-      bottles.push({ id: `L${r.line}-${i}`, name, group, solo: r.chemical?.solo, current: r.location });
+      bottles.push({ id: `L${r.line}-${i}`, name, group, solo: r.chemical?.solo, avoid: r.chemical?.avoid, note: r.chemical?.note, current: r.location });
     }
   }
   return bottles;

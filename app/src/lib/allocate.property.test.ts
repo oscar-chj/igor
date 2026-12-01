@@ -25,6 +25,7 @@ const bottlesArb = (unitCount: number) =>
       fc.record({
         group: groupArb,
         solo: fc.boolean(),
+        avoid: fc.option(fc.subarray([...GROUPS], { maxLength: 3 }), { nil: undefined }),
         current: fc.option(fc.integer({ min: 0, max: Math.max(0, unitCount) }), { nil: undefined }),
       }),
       { minLength: 0, maxLength: 60 },
@@ -36,6 +37,7 @@ const bottlesArb = (unitCount: number) =>
           name: `Chemical ${i % 17}`,
           group: b.group,
           solo: b.solo && i % 17 < 4,
+          avoid: i % 17 >= 4 && i % 17 < 8 ? b.avoid : undefined,
           current: b.current === undefined ? undefined : `Unit ${b.current}`,
         }),
       ),
@@ -68,6 +70,20 @@ describe("allocate: safety properties", () => {
         for (const u of plan.units) {
           const inUnit = u.bottleIds.map((id) => byId.get(id)!);
           if (inUnit.some((b) => b.solo)) expect(new Set(inUnit.map((b) => b.name)).size).toBe(1);
+        }
+      }),
+      RUNS,
+    );
+  });
+
+  it("never puts a chemical in a unit with a group it must avoid", () => {
+    fc.assert(
+      fc.property(scenario, ({ units, bottles }) => {
+        const plan = run(bottles, units);
+        const byId = new Map(bottles.map((b) => [b.id, b]));
+        for (const u of plan.units) {
+          const inUnit = u.bottleIds.map((id) => byId.get(id)!);
+          for (const a of inUnit) for (const b of inUnit) if (a !== b) expect(a.avoid?.includes(b.group!) ?? false).toBe(false);
         }
       }),
       RUNS,

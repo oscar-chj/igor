@@ -19,6 +19,7 @@
   - [x] 11.1 Oxidizers kept apart from general stock (organics such as sugars, glycerol, starch)
   - [x] 11.2 "Store alone" flag for 10 chemicals (nitric, perchloric, hydrofluoric acid, chlorates, hypochlorites, peroxide, ammonium nitrate); new property test
   - [x] 11.3 Citric acid moved to organic acids; warnings added for ammonium chloride and sodium thiosulfate
+- [x] 11.4 Round-2 review: per-chemical "avoid" groups (ammonium chloride vs bases, thiosulfate and iron vs acids), notes shown on plan and printout, `rules.test.ts`
 - [x] 12. Shopping list: smallest set of extra units that fits every storable bottle, with a "Try it" button
 - [ ] 13. Deploy the static build and put the live URL in the README
 - [ ] 14. Record the demo video (under 3 minutes)

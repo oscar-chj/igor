@@ -22,7 +22,7 @@ IGOR stitches together three things that don't normally meet:
 ```sh
 docker compose up -d app        # first run builds the image and installs dependencies
 # open http://localhost:5173/?demo
-docker compose run --rm --no-deps -T app npm test         # 24 tests, incl. property tests
+docker compose run --rm --no-deps -T app npm test         # 29 tests, incl. property tests
 docker compose run --rm --no-deps -T app npm run build    # static site in app/dist
 ```
 Demo flow: **Today** (78 dangerous pairs in an alphabetical stockroom) → **IGOR's plan** (where each bottle goes, what spilled, the shopping list, and "Try it") → **Interference graph** → **Allocation trace** → Ask PubChem about "Zinc chloride" → Print.
@@ -30,7 +30,7 @@ Demo flow: **Today** (78 dangerous pairs in an alphabetical stockroom) → **IGO
 ## Safety design
 - Storage groups come from a hand-checked table ([`app/scripts/curated.csv`](app/scripts/curated.csv)), never from hazard codes alone. H314 covers both acids and bases.
 - An unknown chemical stays "unclassified" until the user picks a group. PubChem only suggests a group, and makes no suggestion when the codes are ambiguous.
-- The safety contract is enforced by property-based tests ([`allocate.property.test.ts`](app/src/lib/allocate.property.test.ts), 300 random stockrooms per property). IGOR never puts incompatible groups together, never mixes a store-alone chemical with others, never exceeds capacity, never puts acids on metal shelves, accounts for every bottle, and never places explosives.
+- The safety contract is enforced by property-based tests ([`allocate.property.test.ts`](app/src/lib/allocate.property.test.ts), 300 random stockrooms per property). IGOR never puts incompatible groups together, never mixes a store-alone chemical with others, honours per-chemical keep-apart rules (ammonium chloride vs bases, thiosulfate vs acids), never exceeds capacity, never puts acids on metal shelves, accounts for every bottle, and never places explosives.
 - IGOR gives advice. The SDS and the district safety officer decide.
 
 ## How Kiro was used

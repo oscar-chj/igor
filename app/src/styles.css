@@ -185,3 +185,5 @@ footer p { margin: 4px 0; }
 
 .shopping { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 10px 12px; margin-bottom: 12px; border-radius: 10px; background: rgba(182, 255, 59, 0.07); border: 1px solid rgba(182, 255, 59, 0.35); font-size: 14px; }
 
+.note { display: block; font-size: 11px; color: var(--warn); margin-top: 2px; }
+

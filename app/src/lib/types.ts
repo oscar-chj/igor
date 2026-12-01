@@ -10,6 +10,8 @@ export interface Chemical {
   note?: string;
   /** Must not share a unit with any other chemical, even one in the same group. */
   solo?: boolean;
+  /** Extra groups this chemical must not share a unit with, beyond its group's rules. */
+  avoid?: Group[];
   hCodes: string[];
   source: string;
 }
@@ -21,6 +23,8 @@ export interface Bottle {
   group: Group | null;
   /** Shares a unit only with bottles of the same chemical. */
   solo?: boolean;
+  avoid?: Group[];
+  note?: string;
   /** Where the bottle sits today, as typed by the user. */
   current?: string;
 }
