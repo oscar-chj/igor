@@ -1,0 +1,41 @@
+{
+  "todayAlarm": "78\ndangerous pairs share a shelf right now, plus 7 bottles in the wrong kind of storage.\nFix it",
+  "planHead": "39 of 45 bottles placed safely · 33 moves · 6 need your attention",
+  "shopping": "IGOR's shopping list: add 2 corrosives cabinets and 2 open shelves and every storable bottle fits.",
+  "spills": [
+    "EX\nPicric acid\nDo not store. Contact your hazmat or EHS contact for removal.",
+    "??\nZinc chloride\nChoose a storage group first.",
+    "OX\nSodium hypochlorite\nEvery allowed unit already holds an incompatible group (TX, IA). Add one more open shelf.",
+    "OB\nTriethylamine\nEvery allowed unit already holds an incompatible group (IB, OA, TX, OX, IA). Add one more corrosives cabinet or open shelf.",
+    "WR\nSodium\nEvery allowed unit already holds an incompatible group (TX, OX, IA). Add one more open shelf.",
+    "OXA\nNitric acid\nEvery allowed unit already holds an incompatible group (IB, OA, TX, OX, IA). Add one more corrosives cabinet or open shelf."
+  ],
+  "planAfter": "43 of 45 bottles placed safely · 38 moves · 2 need your attention",
+  "spillsAfter": [
+    "EX\nPicric acid\nDo not store. Contact your hazmat or EHS contact for removal.",
+    "??\nZinc chloride\nChoose a storage group first."
+  ],
+  "traceHead": [
+    "; igor allocate: 45 bottles, 8 units",
+    "spill  Picric acid [EX]  Do not store. Contact your hazmat or EHS contact for removal.",
+    "spill  Zinc chloride [??]  Choose a storage group first.",
+    "alloc  Ammonium hydroxide [IB]  -> Corrosives cabinet, top",
+    "alloc  Potassium hydroxide [IB]  -> Corrosives cabinet, top",
+    "alloc  Sodium hydroxide [IB]  -> Corrosives cabinet, top",
+    "alloc  Sodium hydroxide [IB]  -> Corrosives cabinet, top",
+    "alloc  Activated charcoal [FS]  -> Flammables cabinet",
+    "alloc  Magnesium ribbon [FS]  -> Flammables cabinet",
+    "alloc  Sulfur [FS]  -> Flammables cabinet",
+    "alloc  Acetic acid [OA]  -> Corrosives cabinet, bottom",
+    "alloc  Benzoic acid [OA]  -> Corrosives cabinet, bottom"
+  ],
+  "traceTail": [
+    "alloc  Sodium chloride [GN]  -> Shelf C",
+    "alloc  Starch [GN]  -> Shelf C",
+    "; 39 placed, 6 spilled, 33 moves"
+  ],
+  "pubchem": "IGOR doesn't know these yet\n??\nZinc chloride\nZinc Chloride · CID 5727 · Cl2Zn\nH302 H310 H314 H318 H330 H332 H335 H341 H361 H370 H372 H400 H410\n\nNo guess. Corrosive (H314), but GHS codes cannot tell acid from base. Choose a group.\n\nStorage group\nChoose before IGOR places it…\nFL · Flammable liquid\nFS · Flammable solid\nIA · Inorganic acid\nOXA · Oxidizing acid\nOA · Organic acid\nIB · Inorganic base\nOB · Organic base\nOX · Oxidizer\nWR · Water reactive\nTX · Toxic\nEX · Explosive\nGN · General stock",
+  "zincSpill": [
+    "??\nZinc chloride\nChoose a storage group first."
+  ]
+}

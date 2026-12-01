@@ -4,6 +4,8 @@ Paste a school's chemical inventory, list the cabinets it owns, and IGOR says wh
 
 Kiroween 2026 entry, **Frankenstein** category. Built with Kiro.
 
+**Live demo:** https://oscar-chj.github.io/igor/?demo
+
 ## The problem
 - New Jersey DEP inspectors found that **48% of inspected schools store incompatible chemicals together** ([NJ DEP School Chemical Management](https://www.nj.gov/dep/enforcement/schoolchem.html)).
 - University safety offices name the cause: alphabetical shelving puts incompatible chemicals side by side ([U. Maryland EHS](https://www.umaryland.edu/ehs/research-safety/chemical-safety/chemical-segregation-storage-and-incompatible-chemicals/)).

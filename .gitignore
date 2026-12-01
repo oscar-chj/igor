@@ -4,3 +4,5 @@ dist/
 .vercel
 *.bak
 *.bak.*
+video/out/
+docs/media/
