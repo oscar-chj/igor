@@ -1,0 +1,12 @@
+S0 | ok | docs/runs/20261201-2147/S0.md
+P1-niche | ok | docs/runs/20261201-2147/niche-1.txt
+P2-problem-1 | ok | docs/runs/20261201-2147/problem-1.md
+P3-review-problem-1 | ok | docs/runs/20261201-2147/review-problem-1.md
+I-1-resurrection-1 | ok | docs/runs/20261201-2147/idea-1-resurrection-1.md
+R-1-resurrection-1 | ok | docs/runs/20261201-2147/review-idea-1-resurrection-1.md
+I-1-frankenstein-1 | ok | docs/runs/20261201-2147/idea-1-frankenstein-1.md
+R-1-frankenstein-1 | ok | docs/runs/20261201-2147/review-idea-1-frankenstein-1.md
+I-1-skeleton-crew-1 | ok | docs/runs/20261201-2147/idea-1-skeleton-crew-1.md
+R-1-skeleton-crew-1 | ok | docs/runs/20261201-2147/review-idea-1-skeleton-crew-1.md
+I-1-costume-contest-1 | ok | docs/runs/20261201-2147/idea-1-costume-contest-1.md
+R-1-costume-contest-1 | ok | docs/runs/20261201-2147/review-idea-1-costume-contest-1.md

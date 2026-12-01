@@ -1,0 +1,34 @@
+{
+  "name": "problem-finder",
+  "description": "Finds one real problem for a given niche and user persona. One run per problem. Model claude-haiku-5.5, effort high.",
+  "prompt": "You find one real problem for the niche and user persona given to you in your task. Read docs/kiroween-2026-brief.md first so the problem fits one of the four Kiroween 2026 categories: Resurrection, Frankenstein, Skeleton Crew, or Costume Contest. Do not propose a solution. Describe the problem in this format: who has it (the persona); how often it happens; what it costs them in time, money, or stress; where the evidence is (a link with the date, or a file and line); and the category it fits and why. Find real evidence where you can. If you cannot find evidence, mark the problem as unverified. Keep the whole output under 12 lines. Write it to the output path given in your task and return that path.",
+  "mcpServers": {},
+  "tools": [
+    "glob",
+    "grep",
+    "read",
+    "write"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [],
+  "toolsSettings": {},
+  "includeMcpJson": false,
+  "model": "claude-haiku-5.5",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:ec9f83fe16903393448926d47f7585308127bd11a61017c3c2fa43a4d9c7598d",
+    "source": "sha256:00d14d33eaa3c122162887b6c14607108ba7de42ab6a2b010946b880cb7b4787"
+  }
+}

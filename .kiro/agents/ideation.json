@@ -1,0 +1,34 @@
+{
+  "name": "ideation",
+  "description": "Produces one app idea for one problem. One run per idea, 8 per problem. Model claude-opus-5.5, effort medium.",
+  "prompt": "You produce one app idea that solves the problem given in your task. Your task tells you which idea number you are (1 to 8) and lists the earlier ideas for this problem. Do not repeat or closely copy any earlier idea. Read docs/kiroween-2026-brief.md first. The idea must fit exactly one of the four categories: Resurrection, Frankenstein, Skeleton Crew, or Costume Contest. Write it in this format: app name; one-sentence pitch; target user (from the problem); category and why it fits; the Kiro features you will use, chosen from specs, agent hooks, steering, MCP, custom agents, Kiro Crew, Kiro powers, and property-based testing; the core features for a first working version; the three-minute demo storyline, which must show the whole app working from start to finish. Do not rate or rank your idea. Write it to the output path given in your task and return that path.",
+  "mcpServers": {},
+  "tools": [
+    "glob",
+    "grep",
+    "read",
+    "write"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [],
+  "toolsSettings": {},
+  "includeMcpJson": false,
+  "model": "claude-opus-5.5",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:ec9f83fe16903393448926d47f7585308127bd11a61017c3c2fa43a4d9c7598d",
+    "source": "sha256:0e9e52e7379dba5e6b6fe9804236372205bc1341daad70dfc3686b19e8f43549"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "allocator-properties-on-save",
+      "description": "Re-run the safety property tests whenever the allocator, the matrix or the dataset changes.",
+      "trigger": "PostFileSave",
+      "matcher": "app[\\\\/]src[\\\\/](lib[\\\\/](allocate|groups|audit|inventory)\\.ts|data[\\\\/]chemicals\\.json)$",
+      "timeout": 180,
+      "action": {
+        "type": "command",
+        "command": "docker compose run --rm --no-deps -T app npx vitest run src/lib"
+      }
+    },
+    {
+      "name": "curated-table-needs-sources",
+      "description": "When the hand-checked chemical table changes, rebuild the dataset and check every row resolves on PubChem.",
+      "trigger": "PostFileSave",
+      "matcher": "app[\\\\/]scripts[\\\\/]curated\\.csv$",
+      "timeout": 600,
+      "action": {
+        "type": "command",
+        "command": "docker compose run --rm --no-deps -T app sh -c \"npm run dataset && npx vitest run src/lib/data.test.ts\""
+      }
+    },
+    {
+      "name": "safety-copy-review",
+      "description": "Ask the agent to check new UI copy against the safety steering rules.",
+      "trigger": "PostFileSave",
+      "matcher": "app[\\\\/]src[\\\\/]App\\.tsx$",
+      "action": {
+        "type": "agent",
+        "prompt": "App.tsx was saved. Check any user-facing text you just changed against .kiro/steering/safety.md rules 1, 3 and 6. Report violations in one line each, or say 'copy ok'."
+      }
+    }
+  ]
+}

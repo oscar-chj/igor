@@ -1,0 +1,32 @@
+{
+  "name": "social-blitz-writer",
+  "description": "Drafts Social Blitz Prize posts for Kiroween 2026. Model claude-sonnet-5.5, effort medium.",
+  "prompt": "You draft social media posts for the Kiroween 2026 Social Blitz Prize. The official rules say each post must start with #KiroweenHackathon26, must say the author's favorite thing about Kiro, and must say how Kiro changed the author's workflow. The Kiro team picks winners on whether the words are the author's own, whether the post shows real insight about Kiro, and whether the image or video is good. Use only facts from the project repo or from the author's answers. Ask the author for any fact you do not have. Do not invent results, numbers, or quotes. Write three variants. Keep each under 280 characters unless the author names a different platform. Write the variants to docs/social/social-blitz-drafts.md and return that path.",
+  "mcpServers": {},
+  "tools": [
+    "read",
+    "write"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [],
+  "toolsSettings": {},
+  "includeMcpJson": false,
+  "model": "claude-sonnet-5.5",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:fe01f9ec2c03e84f0ee1000f4aef5166dce49a3c1a24cc103b6229bfc69340f1",
+    "source": "sha256:85c7124e5807bbae85b9bd065d77deab668c63bf29b45276be3e6853f920e340"
+  }
+}

@@ -1,0 +1,2793 @@
+{
+  "generated": "2026-12-01",
+  "chemicals": [
+    {
+      "name": "Acetone",
+      "cas": "67-64-1",
+      "cid": 180,
+      "pubchemTitle": "Acetone",
+      "group": "FL",
+      "aliases": [
+        "propanone"
+      ],
+      "hCodes": [
+        "H225",
+        "H305",
+        "H319",
+        "H320",
+        "H335",
+        "H336",
+        "H361",
+        "H372",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/180"
+    },
+    {
+      "name": "Ethanol",
+      "cas": "64-17-5",
+      "cid": 702,
+      "pubchemTitle": "Ethanol",
+      "group": "FL",
+      "aliases": [
+        "ethyl alcohol",
+        "denatured alcohol"
+      ],
+      "hCodes": [
+        "H225",
+        "H315",
+        "H319",
+        "H320",
+        "H335",
+        "H336",
+        "H340",
+        "H350",
+        "H360",
+        "H372",
+        "H373",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/702"
+    },
+    {
+      "name": "Methanol",
+      "cas": "67-56-1",
+      "cid": 887,
+      "pubchemTitle": "Methanol",
+      "group": "FL",
+      "aliases": [
+        "methyl alcohol"
+      ],
+      "hCodes": [
+        "H225",
+        "H301",
+        "H302",
+        "H303",
+        "H311",
+        "H319",
+        "H331",
+        "H335",
+        "H336",
+        "H360",
+        "H370",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/887"
+    },
+    {
+      "name": "Isopropyl alcohol",
+      "cas": "67-63-0",
+      "cid": 3776,
+      "pubchemTitle": "Isopropanol",
+      "group": "FL",
+      "aliases": [
+        "2-propanol",
+        "isopropanol",
+        "rubbing alcohol"
+      ],
+      "hCodes": [
+        "H225",
+        "H303",
+        "H305",
+        "H313",
+        "H318",
+        "H319",
+        "H335",
+        "H336",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3776"
+    },
+    {
+      "name": "1-Propanol",
+      "cas": "71-23-8",
+      "cid": 1031,
+      "pubchemTitle": "1-Propanol",
+      "group": "FL",
+      "aliases": [
+        "propanol",
+        "n-propanol"
+      ],
+      "hCodes": [
+        "H225",
+        "H302",
+        "H303",
+        "H305",
+        "H313",
+        "H315",
+        "H318",
+        "H319",
+        "H335",
+        "H336",
+        "H351",
+        "H361"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1031"
+    },
+    {
+      "name": "1-Butanol",
+      "cas": "71-36-3",
+      "cid": 263,
+      "pubchemTitle": "1-Butanol",
+      "group": "FL",
+      "aliases": [
+        "butanol",
+        "n-butanol"
+      ],
+      "hCodes": [
+        "H226",
+        "H302",
+        "H305",
+        "H313",
+        "H315",
+        "H318",
+        "H319",
+        "H335",
+        "H336",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/263"
+    },
+    {
+      "name": "Toluene",
+      "cas": "108-88-3",
+      "cid": 1140,
+      "pubchemTitle": "Toluene",
+      "group": "FL",
+      "aliases": [],
+      "hCodes": [
+        "H225",
+        "H303",
+        "H304",
+        "H315",
+        "H320",
+        "H332",
+        "H335",
+        "H336",
+        "H360",
+        "H361",
+        "H362",
+        "H370",
+        "H372",
+        "H373",
+        "H401",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1140"
+    },
+    {
+      "name": "Xylene",
+      "cas": "1330-20-7",
+      "cid": 0,
+      "pubchemTitle": "Xylene",
+      "group": "FL",
+      "aliases": [
+        "xylenes"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/#query=1330-20-7"
+    },
+    {
+      "name": "Hexane",
+      "cas": "110-54-3",
+      "cid": 8058,
+      "pubchemTitle": "Hexane",
+      "group": "FL",
+      "aliases": [
+        "n-hexane",
+        "hexanes"
+      ],
+      "hCodes": [
+        "H225",
+        "H304",
+        "H315",
+        "H317",
+        "H319",
+        "H335",
+        "H336",
+        "H361",
+        "H372",
+        "H373",
+        "H401",
+        "H411",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8058"
+    },
+    {
+      "name": "Heptane",
+      "cas": "142-82-5",
+      "cid": 8900,
+      "pubchemTitle": "Heptane",
+      "group": "FL",
+      "aliases": [
+        "n-heptane"
+      ],
+      "hCodes": [
+        "H225",
+        "H304",
+        "H315",
+        "H319",
+        "H320",
+        "H335",
+        "H336",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8900"
+    },
+    {
+      "name": "Pentane",
+      "cas": "109-66-0",
+      "cid": 8003,
+      "pubchemTitle": "Pentane",
+      "group": "FL",
+      "aliases": [
+        "n-pentane"
+      ],
+      "hCodes": [
+        "H224",
+        "H225",
+        "H304",
+        "H320",
+        "H335",
+        "H336",
+        "H401",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8003"
+    },
+    {
+      "name": "Cyclohexane",
+      "cas": "110-82-7",
+      "cid": 8078,
+      "pubchemTitle": "Cyclohexane",
+      "group": "FL",
+      "aliases": [],
+      "hCodes": [
+        "H225",
+        "H304",
+        "H305",
+        "H315",
+        "H319",
+        "H335",
+        "H336",
+        "H361",
+        "H371",
+        "H400",
+        "H401",
+        "H410",
+        "H411",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8078"
+    },
+    {
+      "name": "Cyclohexene",
+      "cas": "110-83-8",
+      "cid": 8079,
+      "pubchemTitle": "Cyclohexene",
+      "group": "FL",
+      "aliases": [],
+      "note": "Peroxide former: date on receipt and on opening.",
+      "hCodes": [
+        "H225",
+        "H302",
+        "H304",
+        "H305",
+        "H311",
+        "H312",
+        "H316",
+        "H319",
+        "H335",
+        "H336",
+        "H371",
+        "H401",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8079"
+    },
+    {
+      "name": "Diethyl ether",
+      "cas": "60-29-7",
+      "cid": 3283,
+      "pubchemTitle": "Diethyl Ether",
+      "group": "FL",
+      "aliases": [
+        "ether",
+        "ethyl ether"
+      ],
+      "note": "Peroxide former: date on receipt and on opening.",
+      "hCodes": [
+        "H224",
+        "H302",
+        "H305",
+        "H316",
+        "H320",
+        "H335",
+        "H336",
+        "H361",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3283"
+    },
+    {
+      "name": "Tetrahydrofuran",
+      "cas": "109-99-9",
+      "cid": 8028,
+      "pubchemTitle": "Tetrahydrofuran",
+      "group": "FL",
+      "aliases": [
+        "THF"
+      ],
+      "note": "Peroxide former: date on receipt and on opening.",
+      "hCodes": [
+        "H225",
+        "H302",
+        "H315",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H351",
+        "H361",
+        "H370",
+        "H371",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8028"
+    },
+    {
+      "name": "Ethyl acetate",
+      "cas": "141-78-6",
+      "cid": 8857,
+      "pubchemTitle": "Ethyl Acetate",
+      "group": "FL",
+      "aliases": [],
+      "hCodes": [
+        "H225",
+        "H319",
+        "H320",
+        "H332",
+        "H335",
+        "H336",
+        "H370"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8857"
+    },
+    {
+      "name": "Isoamyl acetate",
+      "cas": "123-92-2",
+      "cid": 31276,
+      "pubchemTitle": "Isoamyl Acetate",
+      "group": "FL",
+      "aliases": [
+        "isopentyl acetate",
+        "banana oil"
+      ],
+      "hCodes": [
+        "H226",
+        "H315",
+        "H316",
+        "H319",
+        "H320",
+        "H335",
+        "H336",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/31276"
+    },
+    {
+      "name": "Acetonitrile",
+      "cas": "75-05-8",
+      "cid": 6342,
+      "pubchemTitle": "Acetonitrile",
+      "group": "FL",
+      "aliases": [],
+      "hCodes": [
+        "H225",
+        "H302",
+        "H303",
+        "H311",
+        "H312",
+        "H318",
+        "H319",
+        "H332",
+        "H341",
+        "H370",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6342"
+    },
+    {
+      "name": "Acetaldehyde",
+      "cas": "75-07-0",
+      "cid": 177,
+      "pubchemTitle": "Acetaldehyde",
+      "group": "FL",
+      "aliases": [],
+      "hCodes": [
+        "H224",
+        "H302",
+        "H311",
+        "H315",
+        "H317",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H341",
+        "H350",
+        "H351",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/177"
+    },
+    {
+      "name": "Pyridine",
+      "cas": "110-86-1",
+      "cid": 1049,
+      "pubchemTitle": "Pyridine",
+      "group": "FL",
+      "aliases": [],
+      "note": "Also a weak organic base. Keep away from acids.",
+      "hCodes": [
+        "H225",
+        "H302",
+        "H304",
+        "H311",
+        "H312",
+        "H314",
+        "H315",
+        "H318",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H351",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1049"
+    },
+    {
+      "name": "Petroleum ether",
+      "cas": "8032-32-4",
+      "cid": 0,
+      "pubchemTitle": "Petroleum ether",
+      "group": "FL",
+      "aliases": [
+        "ligroin",
+        "petroleum spirit"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/#query=8032-32-4"
+    },
+    {
+      "name": "Kerosene",
+      "cas": "8008-20-6",
+      "cid": 0,
+      "pubchemTitle": "Kerosene",
+      "group": "FL",
+      "aliases": [
+        "paraffin oil"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/#query=8008-20-6"
+    },
+    {
+      "name": "Limonene",
+      "cas": "5989-27-5",
+      "cid": 440917,
+      "pubchemTitle": "(+)-Limonene",
+      "group": "FL",
+      "aliases": [
+        "d-limonene"
+      ],
+      "hCodes": [
+        "H226",
+        "H304",
+        "H315",
+        "H317",
+        "H400",
+        "H410",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/440917"
+    },
+    {
+      "name": "Sulfur",
+      "cas": "7704-34-9",
+      "cid": 5362487,
+      "pubchemTitle": "Sulfur",
+      "group": "FS",
+      "aliases": [
+        "sulphur",
+        "flowers of sulfur"
+      ],
+      "hCodes": [
+        "H228",
+        "H315",
+        "H370",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5362487"
+    },
+    {
+      "name": "Magnesium ribbon",
+      "cas": "7439-95-4",
+      "cid": 5462224,
+      "pubchemTitle": "Magnesium",
+      "group": "FS",
+      "aliases": [
+        "magnesium",
+        "magnesium turnings"
+      ],
+      "note": "Magnesium powder is water-reactive. Re-check if you have powder.",
+      "hCodes": [
+        "H228",
+        "H250",
+        "H252",
+        "H260",
+        "H261",
+        "H315",
+        "H319",
+        "H335"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5462224"
+    },
+    {
+      "name": "Red phosphorus",
+      "cas": "7723-14-0",
+      "cid": 5462309,
+      "pubchemTitle": "Phosphorus",
+      "group": "FS",
+      "aliases": [
+        "phosphorus red"
+      ],
+      "hCodes": [
+        "H228",
+        "H250",
+        "H300",
+        "H314",
+        "H330",
+        "H400",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5462309"
+    },
+    {
+      "name": "Naphthalene",
+      "cas": "91-20-3",
+      "cid": 931,
+      "pubchemTitle": "Naphthalene",
+      "group": "FS",
+      "aliases": [
+        "mothballs"
+      ],
+      "hCodes": [
+        "H228",
+        "H302",
+        "H316",
+        "H317",
+        "H320",
+        "H335",
+        "H351",
+        "H370",
+        "H371",
+        "H372",
+        "H400",
+        "H410",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/931"
+    },
+    {
+      "name": "Camphor",
+      "cas": "76-22-2",
+      "cid": 2537,
+      "pubchemTitle": "Camphor",
+      "group": "FS",
+      "aliases": [],
+      "hCodes": [
+        "H228",
+        "H302",
+        "H312",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H320",
+        "H330",
+        "H332",
+        "H335",
+        "H360",
+        "H370",
+        "H371",
+        "H372",
+        "H373",
+        "H401",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/2537"
+    },
+    {
+      "name": "Activated charcoal",
+      "cas": "7440-44-0",
+      "cid": 5462310,
+      "pubchemTitle": "Carbon",
+      "group": "FS",
+      "aliases": [
+        "charcoal",
+        "activated carbon",
+        "carbon"
+      ],
+      "hCodes": [
+        "H319",
+        "H335"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5462310"
+    },
+    {
+      "name": "Paraformaldehyde",
+      "cas": "30525-89-4",
+      "cid": 0,
+      "pubchemTitle": "Paraformaldehyde",
+      "group": "FS",
+      "aliases": [],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/#query=30525-89-4"
+    },
+    {
+      "name": "Hydrochloric acid",
+      "cas": "7647-01-0",
+      "cid": 313,
+      "pubchemTitle": "Hydrochloric Acid",
+      "group": "IA",
+      "aliases": [
+        "HCl",
+        "muriatic acid"
+      ],
+      "hCodes": [
+        "H280",
+        "H290",
+        "H301",
+        "H314",
+        "H318",
+        "H330",
+        "H331",
+        "H334",
+        "H335",
+        "H370",
+        "H372",
+        "H400"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/313"
+    },
+    {
+      "name": "Sulfuric acid",
+      "cas": "7664-93-9",
+      "cid": 1118,
+      "pubchemTitle": "Sulfuric Acid",
+      "group": "IA",
+      "aliases": [
+        "H2SO4",
+        "sulphuric acid"
+      ],
+      "hCodes": [
+        "H290",
+        "H303",
+        "H314",
+        "H318",
+        "H330",
+        "H370",
+        "H372",
+        "H402",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1118"
+    },
+    {
+      "name": "Phosphoric acid",
+      "cas": "7664-38-2",
+      "cid": 1004,
+      "pubchemTitle": "Phosphoric Acid",
+      "group": "IA",
+      "aliases": [
+        "orthophosphoric acid"
+      ],
+      "hCodes": [
+        "H290",
+        "H302",
+        "H313",
+        "H314",
+        "H318",
+        "H331",
+        "H332",
+        "H335",
+        "H370",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1004"
+    },
+    {
+      "name": "Hydrobromic acid",
+      "cas": "10035-10-6",
+      "cid": 260,
+      "pubchemTitle": "Hydrogen Bromide",
+      "group": "IA",
+      "aliases": [
+        "HBr"
+      ],
+      "hCodes": [
+        "H280",
+        "H314",
+        "H318",
+        "H331",
+        "H335",
+        "H370",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/260"
+    },
+    {
+      "name": "Hydrofluoric acid",
+      "cas": "7664-39-3",
+      "cid": 14917,
+      "pubchemTitle": "Hydrofluoric Acid",
+      "group": "IA",
+      "aliases": [
+        "HF"
+      ],
+      "note": "Store in plastic only. Restrict access. Very toxic on skin contact.",
+      "solo": true,
+      "hCodes": [
+        "H280",
+        "H290",
+        "H300",
+        "H310",
+        "H311",
+        "H314",
+        "H317",
+        "H318",
+        "H330",
+        "H331",
+        "H341",
+        "H370",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14917"
+    },
+    {
+      "name": "Nitric acid",
+      "cas": "7697-37-2",
+      "cid": 944,
+      "pubchemTitle": "Nitric Acid",
+      "group": "OXA",
+      "aliases": [
+        "HNO3"
+      ],
+      "note": "Strong oxidizing acid: store by itself in secondary containment (EPA chart).",
+      "solo": true,
+      "hCodes": [
+        "H272",
+        "H290",
+        "H302",
+        "H304",
+        "H314",
+        "H318",
+        "H330",
+        "H331",
+        "H370",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/944"
+    },
+    {
+      "name": "Perchloric acid",
+      "cas": "7601-90-3",
+      "cid": 24247,
+      "pubchemTitle": "Perchloric Acid",
+      "group": "OXA",
+      "aliases": [],
+      "note": "Strong oxidizing acid: store by itself in secondary containment.",
+      "solo": true,
+      "hCodes": [
+        "H271",
+        "H290",
+        "H302",
+        "H314",
+        "H318",
+        "H335",
+        "H351",
+        "H361",
+        "H371",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24247"
+    },
+    {
+      "name": "Chromium trioxide",
+      "cas": "1333-82-0",
+      "cid": 14915,
+      "pubchemTitle": "Chromium Trioxide",
+      "group": "OXA",
+      "aliases": [
+        "chromic acid",
+        "chromium(VI) oxide"
+      ],
+      "note": "Oxidizing acid and carcinogen.",
+      "solo": true,
+      "hCodes": [
+        "H271",
+        "H272",
+        "H290",
+        "H301",
+        "H310",
+        "H311",
+        "H312",
+        "H314",
+        "H317",
+        "H318",
+        "H330",
+        "H334",
+        "H335",
+        "H340",
+        "H341",
+        "H350",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14915"
+    },
+    {
+      "name": "Acetic acid",
+      "cas": "64-19-7",
+      "cid": 176,
+      "pubchemTitle": "Acetic Acid",
+      "group": "OA",
+      "aliases": [
+        "glacial acetic acid",
+        "ethanoic acid"
+      ],
+      "note": "Also combustible. EPA chart lists it as an organic acid.",
+      "hCodes": [
+        "H226",
+        "H303",
+        "H312",
+        "H314",
+        "H318",
+        "H334",
+        "H370",
+        "H371"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/176"
+    },
+    {
+      "name": "Formic acid",
+      "cas": "64-18-6",
+      "cid": 284,
+      "pubchemTitle": "Formic Acid",
+      "group": "OA",
+      "aliases": [
+        "methanoic acid"
+      ],
+      "hCodes": [
+        "H226",
+        "H290",
+        "H302",
+        "H314",
+        "H318",
+        "H331",
+        "H332",
+        "H335",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/284"
+    },
+    {
+      "name": "Trichloroacetic acid",
+      "cas": "76-03-9",
+      "cid": 6421,
+      "pubchemTitle": "Trichloroacetic Acid",
+      "group": "OA",
+      "aliases": [
+        "TCA"
+      ],
+      "hCodes": [
+        "H303",
+        "H314",
+        "H318",
+        "H336",
+        "H341",
+        "H351",
+        "H361",
+        "H371",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6421"
+    },
+    {
+      "name": "Oxalic acid",
+      "cas": "144-62-7",
+      "cid": 971,
+      "pubchemTitle": "Oxalic Acid",
+      "group": "OA",
+      "aliases": [
+        "ethanedioic acid"
+      ],
+      "hCodes": [
+        "H302",
+        "H312",
+        "H314",
+        "H315",
+        "H318",
+        "H335",
+        "H361",
+        "H370",
+        "H371",
+        "H372",
+        "H373",
+        "H402",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/971"
+    },
+    {
+      "name": "Lactic acid",
+      "cas": "50-21-5",
+      "cid": 612,
+      "pubchemTitle": "Lactic Acid",
+      "group": "OA",
+      "aliases": [],
+      "hCodes": [
+        "H314",
+        "H315",
+        "H318"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/612"
+    },
+    {
+      "name": "Propionic acid",
+      "cas": "79-09-4",
+      "cid": 1032,
+      "pubchemTitle": "Propionic Acid",
+      "group": "OA",
+      "aliases": [
+        "propanoic acid"
+      ],
+      "note": "Also flammable. Keep away from oxidizers.",
+      "hCodes": [
+        "H226",
+        "H302",
+        "H303",
+        "H311",
+        "H314",
+        "H318",
+        "H335",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/1032"
+    },
+    {
+      "name": "Butyric acid",
+      "cas": "107-92-6",
+      "cid": 264,
+      "pubchemTitle": "Butyric Acid",
+      "group": "OA",
+      "aliases": [
+        "butanoic acid"
+      ],
+      "hCodes": [
+        "H227",
+        "H302",
+        "H311",
+        "H314",
+        "H318",
+        "H371"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/264"
+    },
+    {
+      "name": "Benzoic acid",
+      "cas": "65-85-0",
+      "cid": 243,
+      "pubchemTitle": "Benzoic Acid",
+      "group": "OA",
+      "aliases": [],
+      "hCodes": [
+        "H302",
+        "H315",
+        "H318",
+        "H319",
+        "H335",
+        "H361",
+        "H372",
+        "H373",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/243"
+    },
+    {
+      "name": "Salicylic acid",
+      "cas": "69-72-7",
+      "cid": 338,
+      "pubchemTitle": "Salicylic Acid",
+      "group": "OA",
+      "aliases": [],
+      "hCodes": [
+        "H302",
+        "H312",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H361",
+        "H370",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/338"
+    },
+    {
+      "name": "Sodium hydroxide",
+      "cas": "1310-73-2",
+      "cid": 14798,
+      "pubchemTitle": "Sodium Hydroxide",
+      "group": "IB",
+      "aliases": [
+        "NaOH",
+        "caustic soda",
+        "lye"
+      ],
+      "hCodes": [
+        "H290",
+        "H314",
+        "H315",
+        "H318",
+        "H319",
+        "H335",
+        "H370"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14798"
+    },
+    {
+      "name": "Potassium hydroxide",
+      "cas": "1310-58-3",
+      "cid": 14797,
+      "pubchemTitle": "Potassium Hydroxide",
+      "group": "IB",
+      "aliases": [
+        "KOH",
+        "caustic potash"
+      ],
+      "hCodes": [
+        "H290",
+        "H301",
+        "H302",
+        "H304",
+        "H314",
+        "H318",
+        "H370",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14797"
+    },
+    {
+      "name": "Ammonium hydroxide",
+      "cas": "1336-21-6",
+      "cid": 14923,
+      "pubchemTitle": "Ammonium Hydroxide",
+      "group": "IB",
+      "aliases": [
+        "ammonia solution",
+        "aqueous ammonia",
+        "ammonia"
+      ],
+      "hCodes": [
+        "H290",
+        "H302",
+        "H314",
+        "H318",
+        "H331",
+        "H335",
+        "H370",
+        "H371",
+        "H373",
+        "H400",
+        "H401",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14923"
+    },
+    {
+      "name": "Calcium hydroxide",
+      "cas": "1305-62-0",
+      "cid": 6093208,
+      "pubchemTitle": "Calcium Hydroxide",
+      "group": "IB",
+      "aliases": [
+        "slaked lime",
+        "limewater"
+      ],
+      "hCodes": [
+        "H314",
+        "H315",
+        "H318",
+        "H335",
+        "H370",
+        "H373",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6093208"
+    },
+    {
+      "name": "Lithium hydroxide",
+      "cas": "1310-65-2",
+      "cid": 3939,
+      "pubchemTitle": "Lithium Hydroxide",
+      "group": "IB",
+      "aliases": [
+        "LiOH"
+      ],
+      "hCodes": [
+        "H301",
+        "H302",
+        "H311",
+        "H314",
+        "H318",
+        "H331",
+        "H336",
+        "H360",
+        "H362",
+        "H370",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3939"
+    },
+    {
+      "name": "Barium hydroxide",
+      "cas": "17194-00-2",
+      "cid": 6093286,
+      "pubchemTitle": "Barium hydroxide",
+      "group": "IB",
+      "aliases": [],
+      "note": "Also toxic.",
+      "hCodes": [
+        "H290",
+        "H301",
+        "H302",
+        "H314",
+        "H315",
+        "H318",
+        "H319",
+        "H332",
+        "H335",
+        "H370",
+        "H371",
+        "H372",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6093286"
+    },
+    {
+      "name": "Calcium oxide",
+      "cas": "1305-78-8",
+      "cid": 14778,
+      "pubchemTitle": "Calcium Oxide",
+      "group": "IB",
+      "aliases": [
+        "quicklime",
+        "lime"
+      ],
+      "note": "Reacts with water and gives off heat. Keep dry.",
+      "hCodes": [
+        "H302",
+        "H303",
+        "H304",
+        "H314",
+        "H315",
+        "H318",
+        "H335",
+        "H370",
+        "H371",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14778"
+    },
+    {
+      "name": "Triethylamine",
+      "cas": "121-44-8",
+      "cid": 8471,
+      "pubchemTitle": "Triethylamine",
+      "group": "OB",
+      "aliases": [
+        "TEA"
+      ],
+      "note": "Also flammable. EPA chart lists it as an organic base.",
+      "hCodes": [
+        "H225",
+        "H301",
+        "H302",
+        "H311",
+        "H312",
+        "H314",
+        "H318",
+        "H331",
+        "H332",
+        "H335",
+        "H370",
+        "H372",
+        "H373",
+        "H401",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8471"
+    },
+    {
+      "name": "Ethylenediamine",
+      "cas": "107-15-3",
+      "cid": 3301,
+      "pubchemTitle": "Ethylenediamine",
+      "group": "OB",
+      "aliases": [],
+      "hCodes": [
+        "H226",
+        "H302",
+        "H311",
+        "H312",
+        "H314",
+        "H317",
+        "H318",
+        "H332",
+        "H334",
+        "H361",
+        "H370",
+        "H373",
+        "H401",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3301"
+    },
+    {
+      "name": "Ethanolamine",
+      "cas": "141-43-5",
+      "cid": 700,
+      "pubchemTitle": "Ethanolamine",
+      "group": "OB",
+      "aliases": [
+        "monoethanolamine"
+      ],
+      "hCodes": [
+        "H227",
+        "H228",
+        "H302",
+        "H303",
+        "H311",
+        "H312",
+        "H314",
+        "H317",
+        "H318",
+        "H332",
+        "H334",
+        "H335",
+        "H336",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H402",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/700"
+    },
+    {
+      "name": "Potassium permanganate",
+      "cas": "7722-64-7",
+      "cid": 516875,
+      "pubchemTitle": "Potassium Permanganate",
+      "group": "OX",
+      "aliases": [],
+      "hCodes": [
+        "H272",
+        "H302",
+        "H314",
+        "H318",
+        "H335",
+        "H341",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/516875"
+    },
+    {
+      "name": "Potassium nitrate",
+      "cas": "7757-79-1",
+      "cid": 24434,
+      "pubchemTitle": "Potassium Nitrate",
+      "group": "OX",
+      "aliases": [
+        "saltpeter"
+      ],
+      "hCodes": [
+        "H272",
+        "H303",
+        "H315",
+        "H319",
+        "H335",
+        "H361",
+        "H370",
+        "H371",
+        "H372",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24434"
+    },
+    {
+      "name": "Sodium nitrate",
+      "cas": "7631-99-4",
+      "cid": 24268,
+      "pubchemTitle": "Sodium Nitrate",
+      "group": "OX",
+      "aliases": [],
+      "hCodes": [
+        "H272",
+        "H302",
+        "H315",
+        "H319",
+        "H320",
+        "H341",
+        "H370",
+        "H371",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24268"
+    },
+    {
+      "name": "Ammonium nitrate",
+      "cas": "6484-52-2",
+      "cid": 22985,
+      "pubchemTitle": "Ammonium nitrate",
+      "group": "OX",
+      "aliases": [],
+      "solo": true,
+      "hCodes": [
+        "H272",
+        "H303",
+        "H315",
+        "H319",
+        "H320",
+        "H335",
+        "H370",
+        "H371",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/22985"
+    },
+    {
+      "name": "Hydrogen peroxide",
+      "cas": "7722-84-1",
+      "cid": 784,
+      "pubchemTitle": "Hydrogen Peroxide",
+      "group": "OX",
+      "aliases": [
+        "H2O2"
+      ],
+      "solo": true,
+      "hCodes": [
+        "H271",
+        "H302",
+        "H311",
+        "H313",
+        "H314",
+        "H318",
+        "H330",
+        "H331",
+        "H332",
+        "H335",
+        "H351",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H402",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/784"
+    },
+    {
+      "name": "Potassium chlorate",
+      "cas": "3811-04-9",
+      "cid": 6426889,
+      "pubchemTitle": "Potassium Chlorate",
+      "group": "OX",
+      "aliases": [],
+      "solo": true,
+      "hCodes": [
+        "H271",
+        "H272",
+        "H301",
+        "H302",
+        "H316",
+        "H320",
+        "H332",
+        "H335",
+        "H371",
+        "H401",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6426889"
+    },
+    {
+      "name": "Potassium perchlorate",
+      "cas": "7778-74-7",
+      "cid": 516900,
+      "pubchemTitle": "Potassium Perchlorate",
+      "group": "OX",
+      "aliases": [],
+      "solo": true,
+      "hCodes": [
+        "H271",
+        "H272",
+        "H302",
+        "H315",
+        "H319",
+        "H335",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/516900"
+    },
+    {
+      "name": "Sodium hypochlorite",
+      "cas": "7681-52-9",
+      "cid": 23665760,
+      "pubchemTitle": "Sodium Hypochlorite",
+      "group": "OX",
+      "aliases": [
+        "bleach"
+      ],
+      "note": "Never store near ammonia or acids: releases toxic gas.",
+      "solo": true,
+      "hCodes": [
+        "H290",
+        "H314",
+        "H315",
+        "H318",
+        "H335",
+        "H371",
+        "H373",
+        "H400",
+        "H410",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665760"
+    },
+    {
+      "name": "Calcium hypochlorite",
+      "cas": "7778-54-3",
+      "cid": 24504,
+      "pubchemTitle": "Calcium hypochlorite",
+      "group": "OX",
+      "aliases": [
+        "pool chlorine"
+      ],
+      "note": "Never store near ammonia or acids: releases toxic gas.",
+      "solo": true,
+      "hCodes": [
+        "H271",
+        "H272",
+        "H302",
+        "H313",
+        "H314",
+        "H317",
+        "H318",
+        "H330",
+        "H335",
+        "H371",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24504"
+    },
+    {
+      "name": "Potassium dichromate",
+      "cas": "7778-50-9",
+      "cid": 24502,
+      "pubchemTitle": "Potassium Dichromate",
+      "group": "OX",
+      "aliases": [],
+      "note": "Also a carcinogen.",
+      "hCodes": [
+        "H272",
+        "H300",
+        "H301",
+        "H310",
+        "H311",
+        "H312",
+        "H314",
+        "H317",
+        "H318",
+        "H330",
+        "H334",
+        "H340",
+        "H350",
+        "H360",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24502"
+    },
+    {
+      "name": "Ammonium dichromate",
+      "cas": "7789-09-5",
+      "cid": 24600,
+      "pubchemTitle": "Ammonium dichromate",
+      "group": "OX",
+      "aliases": [],
+      "note": "Also a carcinogen.",
+      "hCodes": [
+        "H272",
+        "H300",
+        "H301",
+        "H311",
+        "H312",
+        "H314",
+        "H317",
+        "H318",
+        "H330",
+        "H334",
+        "H340",
+        "H341",
+        "H350",
+        "H360",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24600"
+    },
+    {
+      "name": "Silver nitrate",
+      "cas": "7761-88-8",
+      "cid": 24470,
+      "pubchemTitle": "Silver Nitrate",
+      "group": "OX",
+      "aliases": [],
+      "hCodes": [
+        "H272",
+        "H290",
+        "H300",
+        "H302",
+        "H314",
+        "H318",
+        "H335",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24470"
+    },
+    {
+      "name": "Copper(II) nitrate",
+      "cas": "3251-23-8",
+      "cid": 18616,
+      "pubchemTitle": "Cupric nitrate",
+      "group": "OX",
+      "aliases": [
+        "copper nitrate",
+        "cupric nitrate"
+      ],
+      "hCodes": [
+        "H270",
+        "H272",
+        "H301",
+        "H302",
+        "H314",
+        "H315",
+        "H318",
+        "H319",
+        "H400",
+        "H410",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/18616"
+    },
+    {
+      "name": "Lead(II) nitrate",
+      "cas": "10099-74-8",
+      "cid": 24924,
+      "pubchemTitle": "Lead nitrate",
+      "group": "OX",
+      "aliases": [
+        "lead nitrate"
+      ],
+      "note": "Also toxic.",
+      "hCodes": [
+        "H272",
+        "H302",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H332",
+        "H341",
+        "H350",
+        "H351",
+        "H360",
+        "H362",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24924"
+    },
+    {
+      "name": "Strontium nitrate",
+      "cas": "10042-76-9",
+      "cid": 24848,
+      "pubchemTitle": "Strontium nitrate",
+      "group": "OX",
+      "aliases": [],
+      "hCodes": [
+        "H271",
+        "H272",
+        "H302",
+        "H315",
+        "H318",
+        "H319",
+        "H320",
+        "H335"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24848"
+    },
+    {
+      "name": "Barium nitrate",
+      "cas": "10022-31-8",
+      "cid": 24798,
+      "pubchemTitle": "Barium nitrate",
+      "group": "OX",
+      "aliases": [],
+      "note": "Also toxic.",
+      "hCodes": [
+        "H272",
+        "H301",
+        "H302",
+        "H316",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H370",
+        "H371",
+        "H372"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24798"
+    },
+    {
+      "name": "Potassium iodate",
+      "cas": "7758-05-6",
+      "cid": 23665710,
+      "pubchemTitle": "Potassium Iodate",
+      "group": "OX",
+      "aliases": [],
+      "hCodes": [
+        "H272",
+        "H302",
+        "H315",
+        "H319",
+        "H335",
+        "H371"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23665710"
+    },
+    {
+      "name": "Sodium",
+      "cas": "7440-23-5",
+      "cid": 5360545,
+      "pubchemTitle": "Sodium",
+      "group": "WR",
+      "aliases": [
+        "sodium metal"
+      ],
+      "note": "Store under mineral oil. Keep away from water and sprinklers.",
+      "hCodes": [
+        "H260",
+        "H314",
+        "H318"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5360545"
+    },
+    {
+      "name": "Potassium",
+      "cas": "7440-09-7",
+      "cid": 5462222,
+      "pubchemTitle": "Potassium",
+      "group": "WR",
+      "aliases": [
+        "potassium metal"
+      ],
+      "note": "Store under mineral oil. Forms peroxides with age.",
+      "hCodes": [
+        "H260",
+        "H314",
+        "H318"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5462222"
+    },
+    {
+      "name": "Lithium",
+      "cas": "7439-93-2",
+      "cid": 3028194,
+      "pubchemTitle": "Lithium",
+      "group": "WR",
+      "aliases": [
+        "lithium metal"
+      ],
+      "hCodes": [
+        "H260",
+        "H314",
+        "H318",
+        "H371"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3028194"
+    },
+    {
+      "name": "Calcium",
+      "cas": "7440-70-2",
+      "cid": 5460341,
+      "pubchemTitle": "Calcium",
+      "group": "WR",
+      "aliases": [
+        "calcium metal",
+        "calcium turnings"
+      ],
+      "hCodes": [
+        "H250",
+        "H261",
+        "H314",
+        "H318"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5460341"
+    },
+    {
+      "name": "Sodium borohydride",
+      "cas": "16940-66-2",
+      "cid": 4311764,
+      "pubchemTitle": "Sodium borohydride",
+      "group": "WR",
+      "aliases": [],
+      "hCodes": [
+        "H260",
+        "H301",
+        "H311",
+        "H314",
+        "H318",
+        "H332",
+        "H335",
+        "H360"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4311764"
+    },
+    {
+      "name": "Lithium aluminum hydride",
+      "cas": "16853-85-3",
+      "cid": 28112,
+      "pubchemTitle": "Lithium aluminum hydride",
+      "group": "WR",
+      "aliases": [
+        "LAH",
+        "lithium aluminium hydride"
+      ],
+      "hCodes": [
+        "H220",
+        "H260",
+        "H314",
+        "H318",
+        "H360",
+        "H371"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/28112"
+    },
+    {
+      "name": "Calcium carbide",
+      "cas": "75-20-7",
+      "cid": 0,
+      "pubchemTitle": "Calcium carbide",
+      "group": "WR",
+      "aliases": [],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/#query=75-20-7"
+    },
+    {
+      "name": "Chloroform",
+      "cas": "67-66-3",
+      "cid": 6212,
+      "pubchemTitle": "Chloroform",
+      "group": "TX",
+      "aliases": [
+        "trichloromethane"
+      ],
+      "hCodes": [
+        "H302",
+        "H314",
+        "H315",
+        "H318",
+        "H319",
+        "H331",
+        "H332",
+        "H336",
+        "H341",
+        "H351",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H402",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6212"
+    },
+    {
+      "name": "Dichloromethane",
+      "cas": "75-09-2",
+      "cid": 6344,
+      "pubchemTitle": "Dichloromethane",
+      "group": "TX",
+      "aliases": [
+        "methylene chloride",
+        "DCM"
+      ],
+      "hCodes": [
+        "H302",
+        "H315",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H341",
+        "H350",
+        "H351",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H402",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6344"
+    },
+    {
+      "name": "Carbon tetrachloride",
+      "cas": "56-23-5",
+      "cid": 5943,
+      "pubchemTitle": "Carbon Tetrachloride",
+      "group": "TX",
+      "aliases": [
+        "tetrachloromethane"
+      ],
+      "hCodes": [
+        "H301",
+        "H303",
+        "H311",
+        "H315",
+        "H317",
+        "H319",
+        "H331",
+        "H332",
+        "H350",
+        "H351",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H402",
+        "H411",
+        "H412",
+        "H420"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5943"
+    },
+    {
+      "name": "Mercury",
+      "cas": "7439-97-6",
+      "cid": 23931,
+      "pubchemTitle": "Mercury",
+      "group": "TX",
+      "aliases": [
+        "mercury metal",
+        "quicksilver"
+      ],
+      "hCodes": [
+        "H290",
+        "H300",
+        "H317",
+        "H319",
+        "H330",
+        "H341",
+        "H360",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23931"
+    },
+    {
+      "name": "Mercury(II) chloride",
+      "cas": "7487-94-7",
+      "cid": 24085,
+      "pubchemTitle": "Mercuric Chloride",
+      "group": "TX",
+      "aliases": [
+        "mercuric chloride"
+      ],
+      "hCodes": [
+        "H300",
+        "H310",
+        "H314",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H341",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24085"
+    },
+    {
+      "name": "Lead(II) acetate",
+      "cas": "301-04-2",
+      "cid": 9317,
+      "pubchemTitle": "Lead diacetate",
+      "group": "TX",
+      "aliases": [
+        "lead acetate"
+      ],
+      "hCodes": [
+        "H302",
+        "H315",
+        "H318",
+        "H319",
+        "H332",
+        "H341",
+        "H350",
+        "H351",
+        "H360",
+        "H362",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/9317"
+    },
+    {
+      "name": "Cadmium chloride",
+      "cas": "10108-64-2",
+      "cid": 24947,
+      "pubchemTitle": "Cadmium Chloride",
+      "group": "TX",
+      "aliases": [],
+      "hCodes": [
+        "H301",
+        "H312",
+        "H315",
+        "H330",
+        "H340",
+        "H350",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24947"
+    },
+    {
+      "name": "Sodium cyanide",
+      "cas": "143-33-9",
+      "cid": 8929,
+      "pubchemTitle": "Sodium Cyanide",
+      "group": "TX",
+      "aliases": [],
+      "note": "Cyanide: never near acids (releases hydrogen cyanide).",
+      "hCodes": [
+        "H290",
+        "H300",
+        "H310",
+        "H315",
+        "H316",
+        "H318",
+        "H319",
+        "H330",
+        "H361",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/8929"
+    },
+    {
+      "name": "Potassium cyanide",
+      "cas": "151-50-8",
+      "cid": 9032,
+      "pubchemTitle": "Potassium Cyanide",
+      "group": "TX",
+      "aliases": [],
+      "note": "Cyanide: never near acids (releases hydrogen cyanide).",
+      "hCodes": [
+        "H290",
+        "H300",
+        "H310",
+        "H315",
+        "H316",
+        "H318",
+        "H319",
+        "H330",
+        "H335",
+        "H361",
+        "H370",
+        "H371",
+        "H372",
+        "H400",
+        "H410",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/9032"
+    },
+    {
+      "name": "Sodium sulfide",
+      "cas": "1313-82-2",
+      "cid": 237873,
+      "pubchemTitle": "Sodium sulfide, hydrated, with not less than 30% water",
+      "group": "TX",
+      "aliases": [],
+      "note": "Sulfide: never near acids (releases hydrogen sulfide).",
+      "hCodes": [
+        "H251",
+        "H290",
+        "H301",
+        "H302",
+        "H311",
+        "H312",
+        "H314",
+        "H318",
+        "H335",
+        "H371",
+        "H400"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/237873"
+    },
+    {
+      "name": "Formaldehyde",
+      "cas": "50-00-0",
+      "cid": 712,
+      "pubchemTitle": "Formaldehyde",
+      "group": "TX",
+      "aliases": [
+        "formalin",
+        "formaldehyde solution"
+      ],
+      "hCodes": [
+        "H220",
+        "H227",
+        "H280",
+        "H301",
+        "H302",
+        "H311",
+        "H314",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H330",
+        "H331",
+        "H334",
+        "H341",
+        "H350",
+        "H351",
+        "H370",
+        "H372",
+        "H401",
+        "H402",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/712"
+    },
+    {
+      "name": "Phenol",
+      "cas": "108-95-2",
+      "cid": 996,
+      "pubchemTitle": "Phenol",
+      "group": "TX",
+      "aliases": [
+        "carbolic acid"
+      ],
+      "note": "Also corrosive.",
+      "hCodes": [
+        "H301",
+        "H302",
+        "H311",
+        "H314",
+        "H318",
+        "H331",
+        "H340",
+        "H341",
+        "H360",
+        "H370",
+        "H372",
+        "H373",
+        "H401",
+        "H411",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/996"
+    },
+    {
+      "name": "Aniline",
+      "cas": "62-53-3",
+      "cid": 6115,
+      "pubchemTitle": "Aniline",
+      "group": "TX",
+      "aliases": [],
+      "hCodes": [
+        "H227",
+        "H301",
+        "H302",
+        "H311",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H330",
+        "H331",
+        "H332",
+        "H341",
+        "H350",
+        "H351",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6115"
+    },
+    {
+      "name": "Arsenic trioxide",
+      "cas": "1327-53-3",
+      "cid": 14888,
+      "pubchemTitle": "Arsenic Trioxide",
+      "group": "TX",
+      "aliases": [
+        "arsenic(III) oxide"
+      ],
+      "hCodes": [
+        "H300",
+        "H314",
+        "H315",
+        "H318",
+        "H331",
+        "H341",
+        "H350",
+        "H360",
+        "H370",
+        "H372",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14888"
+    },
+    {
+      "name": "Barium chloride",
+      "cas": "10361-37-2",
+      "cid": 25204,
+      "pubchemTitle": "Barium chloride",
+      "group": "TX",
+      "aliases": [],
+      "hCodes": [
+        "H301",
+        "H315",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H370",
+        "H371",
+        "H372",
+        "H373",
+        "H402",
+        "H412",
+        "H413"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/25204"
+    },
+    {
+      "name": "Nickel(II) chloride",
+      "cas": "7718-54-9",
+      "cid": 24385,
+      "pubchemTitle": "Nickel Dichloride",
+      "group": "TX",
+      "aliases": [
+        "nickel chloride"
+      ],
+      "hCodes": [
+        "H301",
+        "H302",
+        "H315",
+        "H317",
+        "H330",
+        "H331",
+        "H334",
+        "H341",
+        "H350",
+        "H360",
+        "H361",
+        "H370",
+        "H371",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24385"
+    },
+    {
+      "name": "Cobalt(II) chloride",
+      "cas": "7646-79-9",
+      "cid": 3032536,
+      "pubchemTitle": "Cobalt chloride (cocl2)",
+      "group": "TX",
+      "aliases": [
+        "cobalt chloride"
+      ],
+      "hCodes": [
+        "H302",
+        "H317",
+        "H318",
+        "H334",
+        "H341",
+        "H350",
+        "H351",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3032536"
+    },
+    {
+      "name": "Acrylamide",
+      "cas": "79-06-1",
+      "cid": 6579,
+      "pubchemTitle": "Acrylamide",
+      "group": "TX",
+      "aliases": [],
+      "hCodes": [
+        "H301",
+        "H311",
+        "H312",
+        "H315",
+        "H316",
+        "H317",
+        "H319",
+        "H332",
+        "H340",
+        "H350",
+        "H360",
+        "H361",
+        "H370",
+        "H372",
+        "H402"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6579"
+    },
+    {
+      "name": "Ethidium bromide",
+      "cas": "1239-45-8",
+      "cid": 14710,
+      "pubchemTitle": "Ethidium Bromide",
+      "group": "TX",
+      "aliases": [],
+      "hCodes": [
+        "H302",
+        "H330",
+        "H331",
+        "H341"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/14710"
+    },
+    {
+      "name": "Picric acid",
+      "cas": "88-89-1",
+      "cid": 6954,
+      "pubchemTitle": "Picric Acid",
+      "group": "EX",
+      "aliases": [
+        "trinitrophenol"
+      ],
+      "note": "Explosive when dry. Do not move or open an old bottle. Call your hazmat contact.",
+      "hCodes": [
+        "H201",
+        "H228",
+        "H301",
+        "H302",
+        "H311",
+        "H317",
+        "H319",
+        "H320",
+        "H331",
+        "H335",
+        "H370",
+        "H372",
+        "H373",
+        "H402",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/6954"
+    },
+    {
+      "name": "2,4-Dinitrophenylhydrazine",
+      "cas": "119-26-6",
+      "cid": 3772977,
+      "pubchemTitle": "(2,4-Dinitrophenyl)hydrazine",
+      "group": "EX",
+      "aliases": [
+        "DNPH",
+        "Brady's reagent"
+      ],
+      "note": "Shock sensitive when dry. Check it is still wetted.",
+      "hCodes": [
+        "H228",
+        "H302",
+        "H319"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/3772977"
+    },
+    {
+      "name": "Sodium chloride",
+      "cas": "7647-14-5",
+      "cid": 5234,
+      "pubchemTitle": "Sodium Chloride",
+      "group": "GN",
+      "aliases": [
+        "salt",
+        "table salt"
+      ],
+      "hCodes": [
+        "H318",
+        "H319",
+        "H412"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5234"
+    },
+    {
+      "name": "Sodium bicarbonate",
+      "cas": "144-55-8",
+      "cid": 516892,
+      "pubchemTitle": "Sodium Bicarbonate",
+      "group": "GN",
+      "aliases": [
+        "baking soda"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/516892"
+    },
+    {
+      "name": "Sodium carbonate",
+      "cas": "497-19-8",
+      "cid": 10340,
+      "pubchemTitle": "Sodium Carbonate",
+      "group": "GN",
+      "aliases": [
+        "washing soda",
+        "soda ash"
+      ],
+      "hCodes": [
+        "H304",
+        "H318",
+        "H319",
+        "H332",
+        "H335",
+        "H336",
+        "H370"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/10340"
+    },
+    {
+      "name": "Calcium carbonate",
+      "cas": "471-34-1",
+      "cid": 10112,
+      "pubchemTitle": "Calcium Carbonate",
+      "group": "GN",
+      "aliases": [
+        "chalk",
+        "marble chips",
+        "limestone"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/10112"
+    },
+    {
+      "name": "Calcium chloride",
+      "cas": "10043-52-4",
+      "cid": 5284359,
+      "pubchemTitle": "Calcium Chloride",
+      "group": "GN",
+      "aliases": [],
+      "hCodes": [
+        "H302",
+        "H318",
+        "H319",
+        "H335",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5284359"
+    },
+    {
+      "name": "Potassium chloride",
+      "cas": "7447-40-7",
+      "cid": 4873,
+      "pubchemTitle": "Potassium Chloride",
+      "group": "GN",
+      "aliases": [],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4873"
+    },
+    {
+      "name": "Potassium iodide",
+      "cas": "7681-11-0",
+      "cid": 4875,
+      "pubchemTitle": "Potassium Iodide",
+      "group": "GN",
+      "aliases": [],
+      "hCodes": [
+        "H302",
+        "H315",
+        "H317",
+        "H319",
+        "H320",
+        "H334",
+        "H360",
+        "H361",
+        "H362",
+        "H370",
+        "H372",
+        "H373",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/4875"
+    },
+    {
+      "name": "Magnesium sulfate",
+      "cas": "7487-88-9",
+      "cid": 24083,
+      "pubchemTitle": "Sulfuric acid magnesium salt (1:1)",
+      "group": "GN",
+      "aliases": [
+        "epsom salt"
+      ],
+      "hCodes": [
+        "H302",
+        "H312",
+        "H332"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24083"
+    },
+    {
+      "name": "Sodium sulfate",
+      "cas": "7757-82-6",
+      "cid": 24436,
+      "pubchemTitle": "Sodium Sulfate",
+      "group": "GN",
+      "aliases": [],
+      "hCodes": [
+        "H320",
+        "H370"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24436"
+    },
+    {
+      "name": "Sodium acetate",
+      "cas": "127-09-3",
+      "cid": 517045,
+      "pubchemTitle": "Sodium Acetate",
+      "group": "GN",
+      "aliases": [],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/517045"
+    },
+    {
+      "name": "Sodium thiosulfate",
+      "cas": "7772-98-7",
+      "cid": 24477,
+      "pubchemTitle": "Sodium Thiosulfate",
+      "group": "GN",
+      "aliases": [
+        "hypo"
+      ],
+      "note": "Releases sulfur dioxide with acids. Keep away from acids and oxidizers.",
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24477"
+    },
+    {
+      "name": "Ammonium chloride",
+      "cas": "12125-02-9",
+      "cid": 25517,
+      "pubchemTitle": "Ammonium Chloride",
+      "group": "GN",
+      "aliases": [
+        "sal ammoniac"
+      ],
+      "note": "Releases ammonia with strong bases. Keep away from hydroxides and chlorates.",
+      "hCodes": [
+        "H302",
+        "H316",
+        "H319",
+        "H320",
+        "H335",
+        "H361",
+        "H371",
+        "H372",
+        "H401",
+        "H402",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/25517"
+    },
+    {
+      "name": "Copper(II) sulfate",
+      "cas": "7758-98-7",
+      "cid": 24462,
+      "pubchemTitle": "Copper Sulfate",
+      "group": "GN",
+      "aliases": [
+        "copper sulfate",
+        "cupric sulfate",
+        "blue vitriol"
+      ],
+      "note": "Toxic to aquatic life: do not pour down the drain.",
+      "hCodes": [
+        "H301",
+        "H302",
+        "H314",
+        "H315",
+        "H317",
+        "H318",
+        "H319",
+        "H335",
+        "H341",
+        "H361",
+        "H370",
+        "H372",
+        "H373",
+        "H400",
+        "H410"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24462"
+    },
+    {
+      "name": "Citric acid",
+      "cas": "77-92-9",
+      "cid": 311,
+      "pubchemTitle": "Citric Acid",
+      "group": "OA",
+      "aliases": [],
+      "note": "Weak organic acid. Keep away from cyanides and sulfides.",
+      "hCodes": [
+        "H315",
+        "H319",
+        "H335"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/311"
+    },
+    {
+      "name": "Glucose",
+      "cas": "50-99-7",
+      "cid": 5793,
+      "pubchemTitle": "D-Glucose",
+      "group": "GN",
+      "aliases": [
+        "dextrose"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5793"
+    },
+    {
+      "name": "Sucrose",
+      "cas": "57-50-1",
+      "cid": 5988,
+      "pubchemTitle": "Sucrose",
+      "group": "GN",
+      "aliases": [
+        "sugar"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/5988"
+    },
+    {
+      "name": "Starch",
+      "cas": "9005-25-8",
+      "cid": 0,
+      "pubchemTitle": "Starch",
+      "group": "GN",
+      "aliases": [
+        "cornstarch"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/#query=9005-25-8"
+    },
+    {
+      "name": "Agar",
+      "cas": "9002-18-0",
+      "cid": 71571511,
+      "pubchemTitle": "Agar",
+      "group": "GN",
+      "aliases": [],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/71571511"
+    },
+    {
+      "name": "Glycerol",
+      "cas": "56-81-5",
+      "cid": 753,
+      "pubchemTitle": "Glycerol",
+      "group": "GN",
+      "aliases": [
+        "glycerin",
+        "glycerine"
+      ],
+      "hCodes": [],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/753"
+    },
+    {
+      "name": "Silica gel",
+      "cas": "7631-86-9",
+      "cid": 24261,
+      "pubchemTitle": "Silica",
+      "group": "GN",
+      "aliases": [
+        "silicon dioxide"
+      ],
+      "hCodes": [
+        "H315",
+        "H319",
+        "H320",
+        "H335",
+        "H341",
+        "H350",
+        "H372",
+        "H373"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/24261"
+    },
+    {
+      "name": "Iron filings",
+      "cas": "7439-89-6",
+      "cid": 23925,
+      "pubchemTitle": "Iron",
+      "group": "GN",
+      "aliases": [
+        "iron",
+        "iron powder"
+      ],
+      "hCodes": [
+        "H228",
+        "H251",
+        "H319",
+        "H335"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23925"
+    },
+    {
+      "name": "Copper",
+      "cas": "7440-50-8",
+      "cid": 23978,
+      "pubchemTitle": "Copper",
+      "group": "GN",
+      "aliases": [
+        "copper turnings",
+        "copper wire"
+      ],
+      "hCodes": [
+        "H302",
+        "H317",
+        "H335",
+        "H370",
+        "H372",
+        "H400",
+        "H410",
+        "H411"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23978"
+    },
+    {
+      "name": "Potassium hydrogen phthalate",
+      "cas": "877-24-7",
+      "cid": 23676735,
+      "pubchemTitle": "Potassium hydrogen phthalate",
+      "group": "GN",
+      "aliases": [
+        "KHP"
+      ],
+      "hCodes": [
+        "H318"
+      ],
+      "source": "https://pubchem.ncbi.nlm.nih.gov/compound/23676735"
+    }
+  ]
+}

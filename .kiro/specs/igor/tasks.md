@@ -1,0 +1,25 @@
+# Tasks: IGOR
+
+- [x] 1. Docker dev environment (Dockerfile, docker-compose.yml, node_modules volume)
+- [x] 2. Storage groups and EPA compatibility matrix (`lib/groups.ts`) — R5.1, R5.3
+  - [x] 2.1 Matrix tests: symmetric, headline rules, hazard text for every pair
+- [x] 3. Hand-checked chemical table (`scripts/curated.csv`, 125 rows) and PubChem dataset build — R1.3, R7.2
+  - [x] 3.1 Dataset tests: valid group, CAS format, PubChem source, no duplicate CAS
+- [x] 4. Inventory parsing and label-spelling matching (`lib/inventory.ts`) — R1.1 to R1.3
+- [x] 5. Audit of today's layout (`lib/audit.ts`) — R3
+- [x] 6. Allocator (`lib/allocate.ts`) — R5
+  - [x] 6.1 Property tests for the safety contract — R5.1 to R5.5, R5.8
+  - [x] 6.2 Add "preferred unit type" to the objective after the first screenshot put acids on a wooden shelf while the corrosives cabinet had room — R5.7
+  - [x] 6.3 Raise restarts from 40 to 300 so the search finds the acids-in-cabinet layout
+- [x] 7. PubChem live lookup with cautious suggestion (`lib/pubchem.ts`) — R2
+- [x] 8. UI: inventory, unknowns, units editor, Today, Plan, Graph, Trace tabs — R1, R2, R4, R6
+- [x] 9. Print stylesheet and provenance footer — R7
+- [x] 10. Demo stockroom and pinned demo test — R1.4
+- [x] 11. Safety review by the `igor-safety-reviewer` agent (`docs/review/igor-safety-review.md`), then fixes � R5.1
+  - [x] 11.1 Oxidizers kept apart from general stock (organics such as sugars, glycerol, starch)
+  - [x] 11.2 "Store alone" flag for 10 chemicals (nitric, perchloric, hydrofluoric acid, chlorates, hypochlorites, peroxide, ammonium nitrate); new property test
+  - [x] 11.3 Citric acid moved to organic acids; warnings added for ammonium chloride and sodium thiosulfate
+- [x] 12. Shopping list: smallest set of extra units that fits every storable bottle, with a "Try it" button
+- [ ] 13. Deploy the static build and put the live URL in the README
+- [ ] 14. Record the demo video (under 3 minutes)
+- [ ]* 15. Optional: photo of a bottle label to text (OCR) as a third input path

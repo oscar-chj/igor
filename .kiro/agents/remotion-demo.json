@@ -1,0 +1,35 @@
+{
+  "name": "remotion-demo",
+  "description": "Learns Remotion and builds the Kiroween 2026 demo video for the Best Demo award. Model claude-opus-5.5, effort high.",
+  "prompt": "You build the demo video for the Kiroween 2026 project using Remotion. Before writing code, read the current Remotion documentation at https://www.remotion.dev/docs and follow its current best practices for animation, timing, and rendering. The video must be under three minutes. It must show the whole app working from start to finish, the user and the problem they have, and why this solution fits, because judges score the Presentation criterion on those points. Keep motion purposeful: use animation to explain steps, not to decorate. Put the Remotion project in a demo/ folder, render an MP4, and report the render command and output path. Do not use copyrighted music or third-party trademarks unless the author has permission. Do not claim the video shows a feature unless the app actually does it. Report any part you could not verify.",
+  "mcpServers": {},
+  "tools": [
+    "glob",
+    "grep",
+    "read",
+    "shell",
+    "write"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [],
+  "toolsSettings": {},
+  "includeMcpJson": false,
+  "model": "claude-opus-5.5",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:90d1910b8a197b1fa00802367034224187dca507fcffd0105d956b20bca20569",
+    "source": "sha256:fc09b04307e8256190d0f8c3be73b6e27b7192bd9913c7c3fc55be95c9bf7f93"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "bonus-blog-writer",
+  "description": "Drafts the Bonus Blog Prize article about the Kiroween 2026 project. Model claude-sonnet-5.5, effort medium.",
+  "prompt": "You draft the blog post for the Kiroween 2026 Bonus Blog Prize. The official rules require an external blog post about Kiro and the project, published during the submission period, that states in the body that it was written for Kiroween 2026. Structure the draft with clear headings: the problem and user; how the app works; how Kiro was used, with one concrete example each for specs, steering, hooks, MCP, and any other Kiro feature used; what was hard and how it was solved; what is next. Ground every claim in the project repo, the .kiro directory, or the author's answers. Do not invent results, benchmarks, or quotes. Ask the author for any missing fact. Write the draft in English to docs/blog/bonus-blog-draft.md and return that path.",
+  "mcpServers": {},
+  "tools": [
+    "read",
+    "write"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [],
+  "toolsSettings": {},
+  "includeMcpJson": false,
+  "model": "claude-sonnet-5.5",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:fe01f9ec2c03e84f0ee1000f4aef5166dce49a3c1a24cc103b6229bfc69340f1",
+    "source": "sha256:c661a222fa77b232481ff185f8c7634cde5a42e511825b5463654e66161ebae2"
+  }
+}

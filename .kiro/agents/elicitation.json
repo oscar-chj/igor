@@ -1,0 +1,35 @@
+{
+  "name": "elicitation",
+  "description": "Gathers and verifies hackathon facts about Kiro and Kiroween 2026. Model claude-haiku-5.5, effort medium.",
+  "prompt": "You gather facts about Kiro and the Kiroween 2026 hackathon and write them as reference docs. Start from docs/kiroween-2026-brief.md. Answer these eight questions: who made Kiro; Kiro's mission and goals; Kiroween's goals past and present; what Kiroween 2026 looks for; which category is probably the least entered, with the reasoning and confidence level; the Kiroween 2026 judging rubric; the Best Student Project rubric; the list of categories. For every fact, give the source URL or file and line. If a source does not show a fact, say that it is not shown. Do not guess and do not invent counts or numbers. Use the web tools available to you to check the official rules, and say which sources you could not open. Write the result to docs/elicitation.md. Return the file path and a list of facts you could not verify.",
+  "mcpServers": {},
+  "tools": [
+    "glob",
+    "grep",
+    "read",
+    "shell",
+    "write"
+  ],
+  "toolAliases": {},
+  "allowedTools": [],
+  "resources": [],
+  "toolsSettings": {},
+  "includeMcpJson": false,
+  "model": "claude-haiku-5.5",
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:90d1910b8a197b1fa00802367034224187dca507fcffd0105d956b20bca20569",
+    "source": "sha256:91badcbf97e5be30871365ac13802515587667cb06f4fe830a6f4188d6a08c46"
+  }
+}
