@@ -6,3 +6,4 @@ dist/
 *.bak.*
 video/out/
 docs/media/
+video/voices/

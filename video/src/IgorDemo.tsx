@@ -1,8 +1,10 @@
 import React from "react";
+import { Audio } from "@remotion/media";
 import {
   AbsoluteFill,
   Easing,
   Img,
+  Sequence,
   Series,
   interpolate,
   spring,
@@ -257,6 +259,52 @@ const D = {
   close: 330,
 };
 export const TOTAL_FRAMES = Object.values(D).reduce((a, b) => a + b, 0);
+
+// Narration: one WAV per scene in public/audio/narration/. Each clip starts NARRATION_START frames
+// into its scene, after the 0.4 s fade-in. NARRATION_FRAMES is each WAV's length at 30 fps,
+// rounded up (scene-01.wav 3.58 s = 108 frames, and so on in order).
+const NARRATION_START = 12;
+const NARRATION_FRAMES = [108, 307, 217, 171, 298, 470, 314, 385, 221, 317, 253, 105, 159, 216];
+
+const sceneStarts: number[] = [];
+Object.values(D).reduce((t, len) => {
+  sceneStarts.push(t);
+  return t + len;
+}, 0);
+
+const NARRATION_WINDOWS = NARRATION_FRAMES.map((len, i) => ({
+  from: sceneStarts[i] + NARRATION_START,
+  to: sceneStarts[i] + NARRATION_START + len,
+}));
+
+const SceneNarration: React.FC<{ n: number }> = ({ n }) => (
+  <Sequence from={NARRATION_START}>
+    <Audio src={staticFile(`audio/narration/scene-${String(n).padStart(2, "0")}.wav`)} volume={0.85} />
+  </Sequence>
+);
+
+// Background music sits at 0.25 between narration clips and 0.12 under them, with 15-frame
+// crossfades, and fades out over the last 2 seconds. The track is 3:56 long, so it plays once.
+// Narration runs at 0.85 so the summed mix stays under 0 dBFS.
+const MUSIC_FADE = 15;
+const MusicBed: React.FC = () => {
+  const frame = useCurrentFrame();
+  const speaking = Math.max(
+    0,
+    ...NARRATION_WINDOWS.map((w) =>
+      interpolate(frame, [w.from - MUSIC_FADE, w.from, w.to - 1, w.to - 1 + MUSIC_FADE], [0, 1, 1, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      }),
+    ),
+  );
+  const bed = interpolate(speaking, [0, 1], [0.25, 0.12]);
+  const outro = interpolate(frame, [TOTAL_FRAMES - 60, TOTAL_FRAMES], [1, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  return <Audio src={staticFile("audio/music.mp3")} volume={bed * outro} />;
+};
 
 const TitleScene: React.FC = () => {
   const f = useCurrentFrame();
@@ -672,21 +720,22 @@ const CloseScene: React.FC = () => (
 
 export const IgorDemo: React.FC = () => (
   <AbsoluteFill style={{ background: C.bg }}>
+    <MusicBed />
     <Series>
-      <Series.Sequence durationInFrames={D.title}><TitleScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.user}><UserScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.alpha}><AlphaScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.app}><AppScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.today}><TodayScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.plan}><PlanScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.tryit}><TryScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.graph}><GraphScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.trace}><TraceScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.unknown}><UnknownScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.tests}><TestsScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.print}><PrintScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.why}><WhyScene /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.close}><CloseScene /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.title}><TitleScene /><SceneNarration n={1} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.user}><UserScene /><SceneNarration n={2} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.alpha}><AlphaScene /><SceneNarration n={3} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.app}><AppScene /><SceneNarration n={4} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.today}><TodayScene /><SceneNarration n={5} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.plan}><PlanScene /><SceneNarration n={6} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.tryit}><TryScene /><SceneNarration n={7} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.graph}><GraphScene /><SceneNarration n={8} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.trace}><TraceScene /><SceneNarration n={9} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.unknown}><UnknownScene /><SceneNarration n={10} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.tests}><TestsScene /><SceneNarration n={11} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.print}><PrintScene /><SceneNarration n={12} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.why}><WhyScene /><SceneNarration n={13} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.close}><CloseScene /><SceneNarration n={14} /></Series.Sequence>
     </Series>
   </AbsoluteFill>
 );

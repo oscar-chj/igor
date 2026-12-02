@@ -49,3 +49,5 @@ The full agent trail, from the reviewed idea to the safety review, is in [`docs/
 ## Data and licenses
 - Hazard statements: PubChem, NIH (public domain). Each chemical links to its PubChem page.
 - Code: MIT, see [LICENSE](LICENSE).
+- Music in the demo video: "Comfortable Mystery" by Kevin MacLeod (incompetech.com), licensed under [Creative Commons: By Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Narration in the demo video: Piper TTS with the en_US LJ Speech "high" voice. LJ Speech is public domain.
