@@ -5,6 +5,7 @@
   "scripts": {
     "studio": "remotion studio",
     "render": "remotion render IgorDemo out/igor-demo-1080p.mp4",
+    "thumbnail": "remotion still Thumbnail out/thumbnail.png --image-format=png",
     "render:720": "remotion render IgorDemo out/igor-demo-720p.mp4 --scale=0.6666666667"
   },
   "dependencies": {

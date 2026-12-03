@@ -15,12 +15,12 @@
 - [x] 8. UI: inventory, unknowns, units editor, Today, Plan, Graph, Trace tabs — R1, R2, R4, R6
 - [x] 9. Print stylesheet and provenance footer — R7
 - [x] 10. Demo stockroom and pinned demo test — R1.4
-- [x] 11. Safety review by the `igor-safety-reviewer` agent (`docs/review/igor-safety-review.md`), then fixes � R5.1
+- [x] 11. Safety review by the `igor-safety-reviewer` agent (`docs/review/igor-safety-review.md`), then fixes � R5.1
   - [x] 11.1 Oxidizers kept apart from general stock (organics such as sugars, glycerol, starch)
   - [x] 11.2 "Store alone" flag for 10 chemicals (nitric, perchloric, hydrofluoric acid, chlorates, hypochlorites, peroxide, ammonium nitrate); new property test
   - [x] 11.3 Citric acid moved to organic acids; warnings added for ammonium chloride and sodium thiosulfate
 - [x] 11.4 Round-2 review: per-chemical "avoid" groups (ammonium chloride vs bases, thiosulfate and iron vs acids), notes shown on plan and printout, `rules.test.ts`
 - [x] 12. Shopping list: smallest set of extra units that fits every storable bottle, with a "Try it" button
-- [ ] 13. Deploy the static build and put the live URL in the README
+- [x] 13. Deploy the static build and put the live URL in the README
 - [ ] 14. Record the demo video (under 3 minutes)
 - [ ]* 15. Optional: photo of a bottle label to text (OCR) as a third input path

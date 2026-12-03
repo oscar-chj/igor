@@ -1,6 +1,6 @@
 {
   "todayAlarm": "78\ndangerous pairs share a shelf right now, plus 7 chemicals in the wrong kind of storage.\nFix it",
-  "planHead": "39 of 45 bottles placed safely · 33 moves · 6 need your attention",
+  "planHead": "39 of 45 bottles placed by IGOR's rules · 33 moves · 6 need your attention",
   "shopping": "IGOR's shopping list: add 2 corrosives cabinets and 2 open shelves and every storable bottle fits.",
   "spills": [
     "EX\nPicric acid\nDo not store. Contact your hazmat or EHS contact for removal.",
@@ -10,7 +10,7 @@
     "WR\nSodium\nEvery allowed unit already holds an incompatible group (TX, OX, IA). Add one more open shelf.",
     "OXA\nNitric acid\nEvery allowed unit already holds an incompatible group (IB, OA, TX, OX, IA). Add one more corrosives cabinet or open shelf."
   ],
-  "planAfter": "43 of 45 bottles placed safely · 38 moves · 2 need your attention",
+  "planAfter": "43 of 45 bottles placed by IGOR's rules · 38 moves · 2 need your attention",
   "spillsAfter": [
     "EX\nPicric acid\nDo not store. Contact your hazmat or EHS contact for removal.",
     "??\nZinc chloride\nChoose a storage group first."

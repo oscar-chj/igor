@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { GroupChip, GroupDiamond } from "./components/Badge";
 import { Graph } from "./components/Graph";
+import { Replay } from "./components/Replay";
 import { allocate, shoppingList } from "./lib/allocate";
 import { audit, type Conflict } from "./lib/audit";
 import { DEMO_INVENTORY, DEMO_UNITS } from "./lib/demo";
 import { GROUPS, GROUP_INFO, UNIT_TYPES, UNIT_TYPE_LABEL, type Group, type UnitType } from "./lib/groups";
 import { CHEMICALS, DATASET_DATE, normalize, parseInventory, toBottles } from "./lib/inventory";
+import { countMoves, frozenSpots, frozenUnitWarning, heldBottles, heldItems, heldLine, heldTraceLine, spillDetail, type Held } from "./lib/frozen";
+import { reasonCount, spotFor } from "./lib/moves";
 import { lookupPubChem, type PubChemResult } from "./lib/pubchem";
 import type { Bottle, Plan, Unit } from "./lib/types";
 
@@ -33,7 +36,7 @@ function usePersistent<T>(key: string, initial: T) {
 }
 
 type Lookup = { status: "loading" } | { status: "done"; result: PubChemResult } | { status: "missing" } | { status: "error"; message: string };
-type Tab = "today" | "plan" | "graph" | "trace";
+type Tab = "today" | "plan" | "graph" | "trace" | "map";
 
 export default function App() {
   const [text, setText] = usePersistent("igor.inventory", "");
@@ -42,7 +45,7 @@ export default function App() {
   const [lookups, setLookups] = useState<Record<string, Lookup>>({});
   const [tab, setTab] = useState<Tab>(() => {
     const t = new URLSearchParams(location.search).get("tab");
-    return t === "plan" || t === "graph" || t === "trace" ? t : "today";
+    return t === "plan" || t === "graph" || t === "trace" || t === "map" ? t : "today";
   });
 
   // ?demo opens the inherited stockroom directly, for links in the README and the video.
@@ -84,8 +87,13 @@ export default function App() {
     setTab("today");
   };
 
-  const pairCount = conflicts.filter((c) => c.kind === "pair").length;
+  // The typed layout, counted the way the replay's frame 0 counts it: one per reason line.
+  const typedAt = useMemo(() => new Map(bottles.map((b) => [b.id, spotFor(b, units)])), [bottles, units]);
+  const reasonTotal = useMemo(() => reasonCount(typedAt.values(), bottles, units, typedAt), [typedAt, bottles, units]);
   const placed = bottles.length - plan.spills.length;
+  // Spots holding an explosive. The plan, like the replay, never moves anything into or out of them.
+  const frozen = useMemo(() => frozenSpots(bottles, units), [bottles, units]);
+  const held = useMemo(() => heldBottles(bottles, units, plan, frozen), [bottles, units, plan, frozen]);
 
   return (
     <div className="app">
@@ -183,10 +191,11 @@ export default function App() {
 
         <section className="col results">
           <nav className="tabs" role="tablist">
-            <TabButton id="today" tab={tab} setTab={setTab} label="Today" badge={pairCount || undefined} danger />
+            <TabButton id="today" tab={tab} setTab={setTab} label="Today" badge={reasonTotal || undefined} danger />
             <TabButton id="plan" tab={tab} setTab={setTab} label="IGOR's plan" badge={plan.spills.length || undefined} />
             <TabButton id="graph" tab={tab} setTab={setTab} label="Interference graph" />
             <TabButton id="trace" tab={tab} setTab={setTab} label="Allocation trace" />
+            <TabButton id="map" tab={tab} setTab={setTab} label="Walk the moves" />
           </nav>
 
           {bottles.length === 0 ? (
@@ -203,6 +212,8 @@ export default function App() {
                   units={units}
                   plan={plan}
                   placed={placed}
+                  frozen={frozen}
+                  held={held}
                   shopping={shopping}
                   onBuy={() =>
                     setUnits((us) => [
@@ -215,11 +226,12 @@ export default function App() {
                 />
               )}
               {tab === "graph" && <Graph bottles={bottles} plan={plan} units={units} />}
+              {tab === "map" && <Replay bottles={bottles} units={units} plan={plan} />}
               {tab === "trace" && (
                 <pre className="trace">
                   {`; igor allocate: ${bottles.length} bottles, ${units.length} units\n`}
-                  {plan.trace.map((l) => l + "\n")}
-                  {`; ${placed} placed, ${plan.spills.length} spilled, ${plan.moves} moves`}
+                  {plan.trace.map((l) => l + (heldTraceLine(l, held, bottles, units, plan) ? "  (not moved: explosive spot)" : "") + "\n")}
+                  {`; ${placed} placed, ${plan.spills.length} spilled, ${countMoves(bottles, units, plan, frozen)} moves`}
                 </pre>
               )}
             </>
@@ -227,7 +239,7 @@ export default function App() {
         </section>
       </main>
 
-      <PrintPlan bottles={bottles} units={units} plan={plan} />
+      <PrintPlan bottles={bottles} units={units} plan={plan} frozen={frozen} held={held} />
 
       <footer>
         <p>
@@ -351,7 +363,7 @@ function Today({ conflicts, onPlan }: { conflicts: Conflict[]; onPlan: () => voi
   if (conflicts.length === 0)
     return (
       <div className="ok-box">
-        <p>No incompatible chemicals share a location today. Add a "current location" column to audit a real stockroom.</p>
+        <p>No conflicts among the groups IGOR knows. Add a "current location" column to audit a real stockroom.</p>
         <button onClick={onPlan}>See IGOR's plan</button>
       </div>
     );
@@ -422,28 +434,56 @@ function summarize(ids: string[], byId: Map<string, Bottle>) {
   return [...m.values()];
 }
 
-function PlanView(props: {
+/** Bottles held by an explosive spot leave the cabinet lists and go to one "Not moved" list. */
+function HeldList({ items }: { items: ReturnType<typeof heldItems> }) {
+  if (items.length === 0) return null;
+  return (
+    <div className="held">
+      <h3>Not moved: explosive spot</h3>
+      <ul>
+        {items.map((x) => (
+          <li key={x.key}>
+            <GroupDiamond group={x.group} size={20} />
+            <strong>
+              {x.name}
+              {x.n > 1 ? ` ×${x.n}` : ""}
+            </strong>
+            <span>
+              {x.now ? `Stays in ${x.now}. ` : ""}
+              {heldLine(x.frozenName)}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export function PlanView(props: {
   bottles: Bottle[];
   units: Unit[];
   plan: Plan;
   placed: number;
+  frozen: Set<string>;
+  held: Held[];
   shopping: { type: UnitType; count: number }[];
   onBuy: () => void;
 }) {
-  const { bottles, units, plan, placed, shopping, onBuy } = props;
+  const { bottles, units, plan, placed, frozen, held, shopping, onBuy } = props;
   const byId = new Map(bottles.map((b) => [b.id, b]));
+  const heldIds = new Set(held.map((h) => h.bottleId));
   return (
     <div className="plan">
       <div className="plan-head">
         <p>
-          <strong>{placed}</strong> of {bottles.length} bottles placed safely · <strong>{plan.moves}</strong> moves ·{" "}
+          <strong>{placed}</strong> of {bottles.length} bottles placed by IGOR's rules · <strong>{countMoves(bottles, units, plan, frozen)}</strong> moves ·{" "}
           <strong className={plan.spills.length ? "bad" : ""}>{plan.spills.length}</strong> need your attention
         </p>
         <button onClick={() => window.print()}>Print the plan</button>
       </div>
       {plan.spills.length > 0 && (
         <div className="spills">
-          <h3>Spilled: IGOR could not place these safely</h3>
+          <h3>Spilled: IGOR could not place these by its rules</h3>
           {shopping.length > 0 && (
             <div className="shopping">
               <span>
@@ -463,16 +503,17 @@ function PlanView(props: {
                 <li key={s.bottleId} className={`spill ${s.reason}`}>
                   <GroupDiamond group={b.group} size={20} />
                   <strong>{b.name}</strong>
-                  <span>{s.detail}</span>
+                  <span>{spillDetail(s.detail, b, units, frozen)}</span>
                 </li>
               );
             })}
           </ul>
         </div>
       )}
+      <HeldList items={heldItems(held, bottles, units, frozen)} />
       <div className="cabinets">
         {units.map((u, i) => {
-          const ids = plan.units[i]?.bottleIds ?? [];
+          const ids = (plan.units[i]?.bottleIds ?? []).filter((id) => !heldIds.has(id));
           const items = summarize(ids, byId);
           const groups = [...new Set(items.map((x) => x.group))];
           return (
@@ -484,6 +525,7 @@ function PlanView(props: {
                   {u.metal ? ", metal" : ""} · {ids.length}/{u.capacity}
                 </span>
               </div>
+              {frozen.has(u.id) && <p className="frozen-warn">{frozenUnitWarning(u.name)}</p>}
               <div className="cab-groups">
                 {groups.map((g) => (
                   <GroupChip key={g ?? "x"} group={g} />
@@ -515,21 +557,24 @@ function PlanView(props: {
   );
 }
 
-function PrintPlan({ bottles, units, plan }: { bottles: Bottle[]; units: Unit[]; plan: Plan }) {
+export function PrintPlan({ bottles, units, plan, frozen, held }: { bottles: Bottle[]; units: Unit[]; plan: Plan; frozen: Set<string>; held: Held[] }) {
   const byId = new Map(bottles.map((b) => [b.id, b]));
+  const heldIds = new Set(held.map((h) => h.bottleId));
+  const heldList = heldItems(held, bottles, units, frozen);
   return (
     <div className="print-only">
       <h1>IGOR shelving plan</h1>
       <p>
-        {bottles.length} bottles · {plan.moves} moves · {plan.spills.length} need attention. Rules: EPA Chemical Segregation Chart. Check each SDS.
+        {bottles.length} bottles · {countMoves(bottles, units, plan, frozen)} moves · {plan.spills.length} need attention. Rules: EPA Chemical Segregation Chart. Check each SDS.
       </p>
       {units.map((u, i) => (
         <section key={u.id}>
           <h2>
             {u.name} ({UNIT_TYPE_LABEL[u.type]})
           </h2>
+          {frozen.has(u.id) && <p>{frozenUnitWarning(u.name)}</p>}
           <ul>
-            {summarize(plan.units[i]?.bottleIds ?? [], byId).map((x) => (
+            {summarize((plan.units[i]?.bottleIds ?? []).filter((id) => !heldIds.has(id)), byId).map((x) => (
               <li key={x.name}>
                 [{x.group}] {x.name}
                 {x.n > 1 ? ` ×${x.n}` : ""} {x.from.size ? `(now: ${[...x.from].join(", ")})` : ""}
@@ -538,13 +583,27 @@ function PrintPlan({ bottles, units, plan }: { bottles: Bottle[]; units: Unit[];
           </ul>
         </section>
       ))}
+      {heldList.length > 0 && (
+        <section>
+          <h2>Not moved: explosive spot</h2>
+          <ul>
+            {heldList.map((x) => (
+              <li key={x.key}>
+                [{x.group}] {x.name}
+                {x.n > 1 ? ` ×${x.n}` : ""}: {x.now ? `Stays in ${x.now}. ` : ""}
+                {heldLine(x.frozenName)}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {plan.spills.length > 0 && (
         <section>
           <h2>Needs attention</h2>
           <ul>
             {plan.spills.map((s) => (
               <li key={s.bottleId}>
-                {byId.get(s.bottleId)!.name}: {s.detail}
+                {byId.get(s.bottleId)!.name}: {spillDetail(s.detail, byId.get(s.bottleId)!, units, frozen)}
               </li>
             ))}
           </ul>

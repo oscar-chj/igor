@@ -1,5 +1,5 @@
 import React from "react";
-import { Audio } from "@remotion/media";
+import { Audio, Video } from "@remotion/media";
 import {
   AbsoluteFill,
   Easing,
@@ -246,25 +246,27 @@ const D = {
   title: 150,
   user: 330,
   alpha: 240,
-  app: 270,
-  today: 360,
-  plan: 570,
-  tryit: 390,
-  graph: 450,
-  trace: 300,
-  unknown: 390,
-  tests: 300,
-  print: 210,
-  why: 210,
-  close: 330,
+  app: 230,
+  today: 330,
+  plan: 540,
+  tryit: 380,
+  walk: 420,
+  graph: 420,
+  trace: 250,
+  unknown: 345,
+  tests: 280,
+  print: 150,
+  why: 180,
+  close: 255,
 };
 export const TOTAL_FRAMES = Object.values(D).reduce((a, b) => a + b, 0);
 
 // Narration: one WAV per scene in public/audio/narration/. Each clip starts NARRATION_START frames
 // into its scene, after the 0.4 s fade-in. NARRATION_FRAMES is each WAV's length at 30 fps,
-// rounded up (scene-01.wav 3.58 s = 108 frames, and so on in order).
+// rounded up (scene-01.wav 3.58 s = 108 frames, and so on in order). Scenes 4, 6, 7, 8 and 12 were
+// regenerated with Piper (voices/regen.py) after the copy changed; scene 8 is Walk the moves.
 const NARRATION_START = 12;
-const NARRATION_FRAMES = [108, 307, 217, 171, 298, 470, 314, 385, 221, 317, 253, 105, 159, 216];
+const NARRATION_FRAMES = [108, 307, 217, 168, 298, 499, 341, 314, 385, 221, 317, 252, 105, 159, 216];
 
 const sceneStarts: number[] = [];
 Object.values(D).reduce((t, len) => {
@@ -439,7 +441,7 @@ const AppScene: React.FC = () => (
       <Line at={120}>
         <b style={{ color: C.acid }}>2</b> List the storage you own: 1 flammables cabinet, 2 corrosives cabinets, 5 shelves.
       </Line>
-      <Line at={190}>IGOR answers in four tabs.</Line>
+      <Line at={190}>IGOR answers in five tabs.</Line>
     </div>
   </Scene>
 );
@@ -471,7 +473,7 @@ const TodayScene: React.FC = () => (
 const PlanScene: React.FC = () => (
   <Scene dur={D.plan} chapter={2}>
     <Side eyebrow="Tab 2 · IGOR's plan" title="Where each bottle goes">
-      <Line at={20}>39 of 45 bottles placed safely, in 33 moves.</Line>
+      <Line at={20}>39 of 45 bottles placed by IGOR's rules, in 33 moves.</Line>
       <Line at={110}>6 bottles could not be placed. Each one gets a reason.</Line>
       <Line at={220}>
         The shopping list: <b style={{ color: C.acid }}>add 2 corrosives cabinets and 2 open shelves.</b>
@@ -488,7 +490,7 @@ const PlanScene: React.FC = () => (
       h={880}
       pan={[{ frames: [360, 450], ys: [0, 440] }]}
       hl={[
-        { x: 0, y: 80, w: 470, h: 34, at: 20, until: 100 },
+        { x: 0, y: 80, w: 480, h: 34, at: 20, until: 100 },
         { x: 0, y: 128, w: 800, h: 312, at: 110, until: 210, color: C.danger },
         { x: 18, y: 170, w: 764, h: 44, at: 220, until: 350 },
         { x: 0, y: 455, w: 258, h: 376, at: 470 },
@@ -507,7 +509,7 @@ const TryScene: React.FC = () => {
       <Side eyebrow="Tab 2 · Try it" title="Buy it, then plan again">
         <Line at={20}>“Try it” adds the four suggested units to your storage list. IGOR plans again.</Line>
         <Line at={130}>Now 43 of 45 bottles are placed.</Line>
-        <Line at={190}>Two still need a person: picric acid (do not store, call your hazmat contact) and zinc chloride (no group yet).</Line>
+        <Line at={190}>Two still need a person: picric acid (do not move it, call hazmat) and zinc chloride (no group yet).</Line>
         <Line at={290}>The new units hold the nitric acid, the inorganic bases and two oxidizers.</Line>
       </Side>
       <Shot src="shots/03-plan.png" iw={800} ih={1380} x={840} y={90} w={980} h={880} opacity={1 - swap} hl={[{ x: 716, y: 176, w: 62, h: 30, at: 40 }]} />
@@ -522,7 +524,7 @@ const TryScene: React.FC = () => {
         opacity={swap}
         pan={pan}
         hl={[
-          { x: 0, y: 80, w: 470, h: 34, at: 130, until: 260 },
+          { x: 0, y: 80, w: 480, h: 34, at: 130, until: 260 },
           { x: 0, y: 128, w: 800, h: 103, at: 190, until: 260, color: C.danger },
           { x: 541, y: 998, w: 259, h: 204, at: 300 },
           { x: 0, y: 1213, w: 800, h: 149, at: 300 },
@@ -530,6 +532,73 @@ const TryScene: React.FC = () => {
       />
       <div style={{ position: "absolute", left: 840, top: 90 }}>
         <Click x={747 * s} y={191 * s} at={90} />
+      </div>
+    </Scene>
+  );
+};
+
+// Tab 5. Real footage of the app's 3D room (app/src/components/Room3D.tsx), recorded from the dev server
+// frame by frame under DevTools virtual time by capture/room-vt.ps1, so 1 capture frame = 1 video frame.
+// Play is clicked at capture frame 15; one move takes 2.5 s (TICK_MS in app/src/components/Replay.tsx).
+const ROOM = { src: "room/room-walk.mp4", iw: 1604, ih: 1206, w: 980 };
+const ROOM_A_FROM = 10; // just before Play: moves 1 to 3
+const ROOM_B_FROM = 1245; // move 16, then "Done · 17 moves, 16 blocked"
+const ROOM_CUT = 290;
+
+const WalkScene: React.FC = () => {
+  const f = useCurrentFrame();
+  const s = ROOM.w / ROOM.iw;
+  const h = ROOM.ih * s;
+  const b = interpolate(f, [ROOM_CUT, ROOM_CUT + 16], [0, 1], clamp);
+  const skipO = interpolate(f, [ROOM_CUT - 6, ROOM_CUT + 4, ROOM_CUT + 40, ROOM_CUT + 54], [0, 1, 1, 0], clamp);
+  const box: React.CSSProperties = {
+    position: "absolute",
+    left: 840,
+    top: 150,
+    width: ROOM.w,
+    height: h,
+    overflow: "hidden",
+    borderRadius: 16,
+    border: `2px solid ${C.line}`,
+    boxShadow: "0 30px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(182,255,59,0.08)",
+    background: C.bg,
+  };
+  return (
+    <Scene dur={D.walk} chapter={2}>
+      <Side eyebrow="Tab 5 · Walk the moves" title="Every move, walked in a 3D room">
+        <Line at={20}>Press Play and a zombie teacher walks the plan: to the shelf, picks up the bottle, carries it to its new cabinet, sets it down.</Line>
+        <Line at={130}>Each label reads “name | hazard symbols”. The move is written under the room.</Line>
+        <Line at={200}>
+          <b style={{ color: C.danger }}>Shelf D holds the explosive.</b> It gets a red ring, and nothing moves into or out of it.
+        </Line>
+      </Side>
+      <div style={box}>
+        <Sequence durationInFrames={ROOM_CUT + 20}>
+          <Video src={staticFile(ROOM.src)} trimBefore={ROOM_A_FROM} muted style={{ width: ROOM.w, height: h }} />
+        </Sequence>
+        <Sequence from={ROOM_CUT}>
+          <div style={{ position: "absolute", inset: 0, opacity: b }}>
+            <Video src={staticFile(ROOM.src)} trimBefore={ROOM_B_FROM} muted style={{ width: ROOM.w, height: h }} />
+          </div>
+        </Sequence>
+        <Highlight r={{ x: 762, y: 597, w: 348, h: 58, at: 200, until: ROOM_CUT - 10, color: C.danger }} s={s} />
+        <Highlight r={{ x: 0, y: 1135, w: 1100, h: 60, at: 130, until: 195 }} s={s} />
+        <div
+          style={{
+            position: "absolute",
+            right: 24,
+            top: 70,
+            opacity: skipO,
+            fontFamily: mono,
+            fontSize: 26,
+            color: C.bg,
+            background: C.acid,
+            borderRadius: 8,
+            padding: "6px 14px",
+          }}
+        >
+          skip ahead to move 16 of 17
+        </div>
       </div>
     </Scene>
   );
@@ -656,7 +725,7 @@ const TestsScene: React.FC = () => (
         </Reveal>
       ))}
       <Reveal at={190}>
-        <Src>fast-check · app/src/lib/allocate.property.test.ts · all 29 tests pass</Src>
+        <Src>fast-check · app/src/lib/allocate.property.test.ts · all 84 tests in 10 files pass</Src>
       </Reveal>
     </div>
   </Scene>
@@ -667,7 +736,7 @@ const PrintScene: React.FC = () => (
     <Side eyebrow="Print" title="Take the plan to the stockroom">
       <Line at={20}>“Print the plan” gives a plain page: each cabinet, each bottle, where it is now, and what needs attention.</Line>
     </Side>
-    <Shot src="shots/08-print.png" iw={1920} ih={1458} x={840} y={90} w={980} h={880} scale={1} ox={310} pan={[{ frames: [40, 180], ys: [0, 578] }]} light />
+    <Shot src="shots/08-print.png" iw={1920} ih={1458} x={840} y={90} w={980} h={880} scale={1} ox={310} pan={[{ frames: [30, 125], ys: [0, 578] }]} light />
   </Scene>
 );
 
@@ -729,13 +798,14 @@ export const IgorDemo: React.FC = () => (
       <Series.Sequence durationInFrames={D.today}><TodayScene /><SceneNarration n={5} /></Series.Sequence>
       <Series.Sequence durationInFrames={D.plan}><PlanScene /><SceneNarration n={6} /></Series.Sequence>
       <Series.Sequence durationInFrames={D.tryit}><TryScene /><SceneNarration n={7} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.graph}><GraphScene /><SceneNarration n={8} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.trace}><TraceScene /><SceneNarration n={9} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.unknown}><UnknownScene /><SceneNarration n={10} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.tests}><TestsScene /><SceneNarration n={11} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.print}><PrintScene /><SceneNarration n={12} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.why}><WhyScene /><SceneNarration n={13} /></Series.Sequence>
-      <Series.Sequence durationInFrames={D.close}><CloseScene /><SceneNarration n={14} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.walk}><WalkScene /><SceneNarration n={8} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.graph}><GraphScene /><SceneNarration n={9} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.trace}><TraceScene /><SceneNarration n={10} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.unknown}><UnknownScene /><SceneNarration n={11} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.tests}><TestsScene /><SceneNarration n={12} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.print}><PrintScene /><SceneNarration n={13} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.why}><WhyScene /><SceneNarration n={14} /></Series.Sequence>
+      <Series.Sequence durationInFrames={D.close}><CloseScene /><SceneNarration n={15} /></Series.Sequence>
     </Series>
   </AbsoluteFill>
 );

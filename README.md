@@ -24,10 +24,10 @@ IGOR stitches together three things that don't normally meet:
 ```sh
 docker compose up -d app        # first run builds the image and installs dependencies
 # open http://localhost:5173/?demo
-docker compose run --rm --no-deps -T app npm test         # 29 tests, incl. property tests
+docker compose run --rm --no-deps -T app npm test         # 84 tests, incl. property tests
 docker compose run --rm --no-deps -T app npm run build    # static site in app/dist
 ```
-Demo flow: **Today** (78 dangerous pairs in an alphabetical stockroom) → **IGOR's plan** (where each bottle goes, what spilled, the shopping list, and "Try it") → **Interference graph** → **Allocation trace** → Ask PubChem about "Zinc chloride" → Print.
+Demo flow: **Today** (78 dangerous pairs in an alphabetical stockroom) → **IGOR's plan** (where each bottle goes, what spilled, the shopping list, and "Try it") → **Interference graph** → **Allocation trace** → **Walk the moves** → Ask PubChem about "Zinc chloride" → Print.
 
 ## Safety design
 - Storage groups come from a hand-checked table ([`app/scripts/curated.csv`](app/scripts/curated.csv)), never from hazard codes alone. H314 covers both acids and bases.
@@ -51,3 +51,4 @@ The full agent trail, from the reviewed idea to the safety review, is in [`docs/
 - Code: MIT, see [LICENSE](LICENSE).
 - Music in the demo video: "Comfortable Mystery" by Kevin MacLeod (incompetech.com), licensed under [Creative Commons: By Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Narration in the demo video: Piper TTS with the en_US LJ Speech "high" voice. LJ Speech is public domain.
+- 3D models: Mini Characters and Mini Shop by Kenney (www.kenney.nl), CC0.
